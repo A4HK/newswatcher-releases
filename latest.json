@@ -1,10 +1,10 @@
 {
   "name": "NewsWatcher",
-  "version": "2.9.0",
+  "version": "2.9.1",
   "date": "2026-12-11",
-  "url": "https://github.com/A4HK/newswatcher-releases/releases/download/v2.9.0/NewsWatcher-2.9.0-setup.exe",
-  "size": 29236235,
-  "sha256": "1be0e102601daef622f201fea60c8c962b1f6bad1ea9dc522b82966e6a9fa364",
-  "notes": "Novedades de la 2.9.0:\n- Actualizaciones automáticas y seguras: la app avisa de las versiones nuevas y solo instala si la firma del manifiesto y el SHA-256 del instalador cuadran.\n- Nueva pestaña ⚙ → Acerca de: versión, «Buscar actualizaciones» y opción para desactivarlas.",
-  "sig": "raTdy+6CNGvvM9sNnvUDSb5E9n6827cpZhAe24gLc4UNBgsPU+Dxn0VdrKkgh+foM0JLLbNLFFtCMJrBLWwkDA=="
+  "url": "https://github.com/A4HK/newswatcher-releases/releases/download/v2.9.1/NewsWatcher-2.9.1-setup.exe",
+  "size": 29238983,
+  "sha256": "c34a22f271c9549ebdb621d2c8d6436024ead1659143f1773b47ba3de8a6fb2f",
+  "notes": "Novedades de la 2.9.1:\n- Barra de progreso al descargar una actualización.\n- El instalador descargado se borra al arrancar, para no dejar archivos sobrantes.",
+  "sig": "naGJYUhqDMTxzOySoBmVfULnOldfnQbuFW0me+qLTN/3LMwcriwVwbW69vQ+5xy4odZC+s/BvcPQAVW+Ce9oCA=="
 }
