@@ -1,10 +1,10 @@
 {
   "name": "NewsWatcher",
-  "version": "2.9.1",
-  "date": "2026-12-11",
-  "url": "https://github.com/A4HK/newswatcher-releases/releases/download/v2.9.1/NewsWatcher-2.9.1-setup.exe",
-  "size": 29238983,
-  "sha256": "c34a22f271c9549ebdb621d2c8d6436024ead1659143f1773b47ba3de8a6fb2f",
-  "notes": "Novedades de la 2.9.1:\n- Barra de progreso al descargar una actualización.\n- El instalador descargado se borra al arrancar, para no dejar archivos sobrantes.",
-  "sig": "naGJYUhqDMTxzOySoBmVfULnOldfnQbuFW0me+qLTN/3LMwcriwVwbW69vQ+5xy4odZC+s/BvcPQAVW+Ce9oCA=="
+  "version": "2.10.0",
+  "date": "2026-12-14",
+  "url": "https://github.com/A4HK/newswatcher-releases/releases/download/v2.10.0/NewsWatcher-2.10.0-setup.exe",
+  "size": 29961352,
+  "sha256": "d80abdf227fcbda384cce1dbe04685a0b38d18bb358a7627160411ea8e2da4d4",
+  "notes": "- Tus preferencias (favoritas, ocultas, leídas, guardadas, filtros, vista, zoom…) se guardan también en la carpeta de datos: ya no se pierden al actualizar y van en la copia de seguridad.\n- Zoom: la barra y las tarjetas se adaptan (menú «⋯»); zoom del 50 al 300 %.\n- Al pulsar una noticia se abre en el lector (ajustable en ⚙ → Preferencias); los enlaces del artículo se abren dentro, con «← Atrás».\n- Nueva pestaña «Todas», sección de inicio elegible, vista «Ampliada», marcador 🔖 en las tarjetas y Guardadas en la barra.\n- Scroll infinito con histórico de 30 días.\n- Directos de YouTube con aviso y chat; modo cine, divisor vídeo/chat y «Abrir en ventana».\n- «Siempre encima» y el panel en el monitor que elijas (arrastrando la cabecera).\n- Asistente con canales de Twitch y mini tutorial.",
+  "sig": "Qxa82PTgwUFPOE8BT2my0/ErTrMmDDaZFjLv3IopP3uwSvUD2ueDSxe6iseknqFDVvs5Y0/TPowQmS3EVVZlCQ=="
 }
