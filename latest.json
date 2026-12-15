@@ -1,10 +1,10 @@
 {
   "name": "NewsWatcher",
-  "version": "2.11.0",
-  "date": "2026-12-15",
-  "url": "https://github.com/A4HK/newswatcher-releases/releases/download/v2.11.0/NewsWatcher-2.11.0-setup.exe",
-  "size": 79734696,
-  "sha256": "b79fdd0a852a2371b83fa474df29869a8abcada4f0a59f9a7ef2ea2932460c82",
-  "notes": "Novedades de la 2.11.0:\n- Chat propio en los directos de Twitch: pestañas para seguir varios canales a la vez (con aviso de mensajes sin leer), emotes de 7TV, BTTV y FrankerFaceZ, insignias y «mensajes nuevos ↓» al subir. Para escribir, el botón «Escribir» abre el chat oficial con tu sesión de Twitch.\n- Directos: vídeo y chat del mismo alto, sin hueco debajo, y los dos se pueden agrandar o encoger arrastrando.\n- Habitaclia como tercer portal en «Buscar inmuebles» (se activa en «Editar» en las búsquedas ya guardadas).\n- Las noticias sin foto (Google News incluido) muestran el logo y el nombre del medio, y el titular ya no repite « - Medio».\n- Atajos de teclado: «?» enseña la lista y «/» va al buscador.\n- Exportar tus fuentes en OPML para llevarlas a otro lector.\n- Campos con tope de longitud y solo cifras en los numéricos, e importación de copias de seguridad más estricta.",
-  "sig": "Q/FQzIM8FNTUVFVBRUtXKbhXZJRp5pdpKFpAl+4rU/XkoVrzjqKQjP64zlaWhZmGZYWedCJV4qcj6gTD9TCGAw=="
+  "version": "2.11.1",
+  "date": "2026-12-16",
+  "url": "https://github.com/A4HK/newswatcher-releases/releases/download/v2.11.1/NewsWatcher-2.11.1-setup.exe",
+  "size": 79740243,
+  "sha256": "aa98bc392ebadafc07f7fbe6cbffab04493a50b33292f275eee1f6555b0dd820",
+  "notes": "Novedades de la 2.11.1 (chat de Twitch):\n- Al abrir el chat ya salen los últimos mensajes, con las insignias reales de Twitch y un punto rojo en las pestañas de los canales en directo.\n- Escribe desde el propio chat con tu cuenta de Twitch (⚙ del chat → Cuenta de Twitch → Conectar, con un código en twitch.tv/activate): responder, selector de emotes y Tab para completar emotes y @nombres.\n- Hasta 3 chats uno al lado del otro (◫ o Ctrl+clic en una pestaña).\n- Resaltar u ocultar palabras y usuarios, ficha de cada usuario, búsqueda y pausa con el ratón encima.\n- Aviso de Windows cuando empieza un directo de un canal que sigues (con la cuenta conectada).\n- Herramientas de moderación (borrar, timeout, ban) en los canales donde moderas.",
+  "sig": "Q1vyqsZhLZuYsszfDkvVXqdwS0JrJuKaQSkJnEsC+aS4pToXiaN3sX/Y91c7hG4cgvIqfeOnoOHFgOQpLuokBg=="
 }
