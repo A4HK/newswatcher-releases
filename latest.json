@@ -1,10 +1,10 @@
 {
   "name": "NewsWatcher",
-  "version": "2.10.2",
+  "version": "2.11.0",
   "date": "2026-12-15",
-  "url": "https://github.com/A4HK/newswatcher-releases/releases/download/v2.10.2/NewsWatcher-2.10.2-setup.exe",
-  "size": 79691330,
-  "sha256": "91f79d5953c7b5d5c2eee8b5b1f3dcafbac258bad95d988e2602b47730b9d0db",
-  "notes": "Novedades de la 2.10.2:\n- Actualizaciones más discretas: a partir de esta versión, al pulsar «Actualizar» ya no aparece la ventana del instalador. NewsWatcher enseña «Instalando la versión…», se cierra, se vuelve a abrir sola y avisa con una notificación cuando termina.\n- Pantalla de carga mientras se traduce un artículo.\n- Los botones de actualizar y de buscar actualizaciones ya no se pueden pulsar en ráfaga.\n- «Siempre encima» y «Vista» quedan sincronizados entre la barra y ⚙ → Preferencias.\n- Panel estrecho: «Añadir», las pestañas de ⚙, el catálogo y la barra del lector ya no se cortan ni se pisan.\n- Los resúmenes de vídeos ya no se llenan de enlaces, y los botones de las tarjetas se ven mejor.\n- Arreglos: el aro rojo que se quedaba en la ✕ del lector y en la última tarjeta pulsada, y el icono de la pestaña en el navegador.",
-  "sig": "3rFpGitvpUxCt4EziQtkIpLGCctXBiYek/Jy3DP567rS698Z5ItfKr48tZ2BnNESLTzNbBxBhWd7in1BkBP0Dg=="
+  "url": "https://github.com/A4HK/newswatcher-releases/releases/download/v2.11.0/NewsWatcher-2.11.0-setup.exe",
+  "size": 79734696,
+  "sha256": "b79fdd0a852a2371b83fa474df29869a8abcada4f0a59f9a7ef2ea2932460c82",
+  "notes": "Novedades de la 2.11.0:\n- Chat propio en los directos de Twitch: pestañas para seguir varios canales a la vez (con aviso de mensajes sin leer), emotes de 7TV, BTTV y FrankerFaceZ, insignias y «mensajes nuevos ↓» al subir. Para escribir, el botón «Escribir» abre el chat oficial con tu sesión de Twitch.\n- Directos: vídeo y chat del mismo alto, sin hueco debajo, y los dos se pueden agrandar o encoger arrastrando.\n- Habitaclia como tercer portal en «Buscar inmuebles» (se activa en «Editar» en las búsquedas ya guardadas).\n- Las noticias sin foto (Google News incluido) muestran el logo y el nombre del medio, y el titular ya no repite « - Medio».\n- Atajos de teclado: «?» enseña la lista y «/» va al buscador.\n- Exportar tus fuentes en OPML para llevarlas a otro lector.\n- Campos con tope de longitud y solo cifras en los numéricos, e importación de copias de seguridad más estricta.",
+  "sig": "Q/FQzIM8FNTUVFVBRUtXKbhXZJRp5pdpKFpAl+4rU/XkoVrzjqKQjP64zlaWhZmGZYWedCJV4qcj6gTD9TCGAw=="
 }
