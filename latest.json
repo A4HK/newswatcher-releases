@@ -1,10 +1,10 @@
 {
   "name": "NewsWatcher",
-  "version": "2.11.1",
+  "version": "2.11.2",
   "date": "2026-12-16",
-  "url": "https://github.com/A4HK/newswatcher-releases/releases/download/v2.11.1/NewsWatcher-2.11.1-setup.exe",
-  "size": 79740243,
-  "sha256": "aa98bc392ebadafc07f7fbe6cbffab04493a50b33292f275eee1f6555b0dd820",
-  "notes": "Novedades de la 2.11.1 (chat de Twitch):\n- Al abrir el chat ya salen los últimos mensajes, con las insignias reales de Twitch y un punto rojo en las pestañas de los canales en directo.\n- Escribe desde el propio chat con tu cuenta de Twitch (⚙ del chat → Cuenta de Twitch → Conectar, con un código en twitch.tv/activate): responder, selector de emotes y Tab para completar emotes y @nombres.\n- Hasta 3 chats uno al lado del otro (◫ o Ctrl+clic en una pestaña).\n- Resaltar u ocultar palabras y usuarios, ficha de cada usuario, búsqueda y pausa con el ratón encima.\n- Aviso de Windows cuando empieza un directo de un canal que sigues (con la cuenta conectada).\n- Herramientas de moderación (borrar, timeout, ban) en los canales donde moderas.",
-  "sig": "Q1vyqsZhLZuYsszfDkvVXqdwS0JrJuKaQSkJnEsC+aS4pToXiaN3sX/Y91c7hG4cgvIqfeOnoOHFgOQpLuokBg=="
+  "url": "https://github.com/A4HK/newswatcher-releases/releases/download/v2.11.2/NewsWatcher-2.11.2-setup.exe",
+  "size": 79739539,
+  "sha256": "9b7038574abbd15ed28639a0296b6183ed7655d282293bbb5d81786f34e9e5f3",
+  "notes": "Novedades de la 2.11.2 (pulido):\n- Bajar rápido por las tarjetas va mucho más fluido: las fotos se cargan al frenar, no todas de golpe.\n- Filtros más compactos en el panel: Buscar y Orden en una sola fila.\n- Los botones responden al pulsarlos, y un fundido suave al cambiar de sección o de vista.\n- Botón «Volver arriba» al bajar mucho.\n- Errores explicados con frases claras, y «Reintentar» en el lector.\n- Una búsqueda sin resultados lo dice claro y ofrece «Limpiar filtros».\n- Tarjetas alineadas, números de las pestañas fijos y más contraste en la fuente y la hora.\n- Ventana del vídeo: «Siempre encima» ahora es un botón con chincheta.",
+  "sig": "DlKaXPIk1qk7du2+5Hagmi2udGvSnyqqpnMDezjvXFQRyK28LZ/P/lJHpmC4kB8KM/Lnp6CZ8VvERgRRuE5MAw=="
 }
