@@ -1,10 +1,10 @@
 {
   "name": "NewsWatcher",
-  "version": "2.10.1",
+  "version": "2.10.2",
   "date": "2026-12-15",
-  "url": "https://github.com/A4HK/newswatcher-releases/releases/download/v2.10.1/NewsWatcher-2.10.1-setup.exe",
-  "size": 79691118,
-  "sha256": "c7d76fb2e26564abd21a444683c94fbcc13bc2686d8d9eef419a6f6a8ce598b5",
-  "notes": "Novedades de la 2.10.1:\n- Traducir en el lector, de inglés a español y de español a inglés, en tu PC y sin internet. El texto traducido se puede seleccionar y copiar; «Ver original» lo deja como estaba.\n- Webs con protección anti-bots: al añadirlas se explica qué pasa y qué alternativa hay; en Mis fuentes se ve qué fuente está bloqueada, y el lector ofrece abrirla en el navegador.\n- Las fuentes que fallan siempre se reintentan cada 6 horas en vez de cada hora.\n- Avisos por palabras clave en cada sección (⚙ → Avisos).\n- Menú «⋯» en la tarjeta: ocultar esa fuente en la sección o marcar la sección como leída. Los botones de la tarjeta se ven siempre.\n- El panel recuerda la sección y la posición al reabrirlo.\n- Imágenes: las pequeñas ya no se ven pixeladas y las noticias sin imagen tienen una portada propia.\n- Barra de secciones con iconos nuevos, contadores más discretos, «EN VIVO» y los módulos (pisos, garajes, series, Twitch) al final.\n- Menos tirones al desplazarse y la recogida de noticias molesta menos al resto del PC.\n- Arreglos: chincheta recta, icono de guardar centrado, avisos que se cortaban con el panel a medio desplegar y el botón de actualizar en pantalla completa.",
-  "sig": "PNjg9E45lnVGPM5Cny1GbzUfJmZ6A1PHOBfEnyZhN3NwdctpwSrpXyjaeP/U/AUEgHMfCT+oUtbNyw6bZMVeBQ=="
+  "url": "https://github.com/A4HK/newswatcher-releases/releases/download/v2.10.2/NewsWatcher-2.10.2-setup.exe",
+  "size": 79691330,
+  "sha256": "91f79d5953c7b5d5c2eee8b5b1f3dcafbac258bad95d988e2602b47730b9d0db",
+  "notes": "Novedades de la 2.10.2:\n- Actualizaciones más discretas: a partir de esta versión, al pulsar «Actualizar» ya no aparece la ventana del instalador. NewsWatcher enseña «Instalando la versión…», se cierra, se vuelve a abrir sola y avisa con una notificación cuando termina.\n- Pantalla de carga mientras se traduce un artículo.\n- Los botones de actualizar y de buscar actualizaciones ya no se pueden pulsar en ráfaga.\n- «Siempre encima» y «Vista» quedan sincronizados entre la barra y ⚙ → Preferencias.\n- Panel estrecho: «Añadir», las pestañas de ⚙, el catálogo y la barra del lector ya no se cortan ni se pisan.\n- Los resúmenes de vídeos ya no se llenan de enlaces, y los botones de las tarjetas se ven mejor.\n- Arreglos: el aro rojo que se quedaba en la ✕ del lector y en la última tarjeta pulsada, y el icono de la pestaña en el navegador.",
+  "sig": "3rFpGitvpUxCt4EziQtkIpLGCctXBiYek/Jy3DP567rS698Z5ItfKr48tZ2BnNESLTzNbBxBhWd7in1BkBP0Dg=="
 }
