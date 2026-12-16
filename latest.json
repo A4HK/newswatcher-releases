@@ -1,10 +1,10 @@
 {
   "name": "NewsWatcher",
-  "version": "2.11.2",
+  "version": "2.12.0",
   "date": "2026-12-16",
-  "url": "https://github.com/A4HK/newswatcher-releases/releases/download/v2.11.2/NewsWatcher-2.11.2-setup.exe",
-  "size": 79739539,
-  "sha256": "9b7038574abbd15ed28639a0296b6183ed7655d282293bbb5d81786f34e9e5f3",
-  "notes": "Novedades de la 2.11.2 (pulido):\n- Bajar rápido por las tarjetas va mucho más fluido: las fotos se cargan al frenar, no todas de golpe.\n- Filtros más compactos en el panel: Buscar y Orden en una sola fila.\n- Los botones responden al pulsarlos, y un fundido suave al cambiar de sección o de vista.\n- Botón «Volver arriba» al bajar mucho.\n- Errores explicados con frases claras, y «Reintentar» en el lector.\n- Una búsqueda sin resultados lo dice claro y ofrece «Limpiar filtros».\n- Tarjetas alineadas, números de las pestañas fijos y más contraste en la fuente y la hora.\n- Ventana del vídeo: «Siempre encima» ahora es un botón con chincheta.",
-  "sig": "DlKaXPIk1qk7du2+5Hagmi2udGvSnyqqpnMDezjvXFQRyK28LZ/P/lJHpmC4kB8KM/Lnp6CZ8VvERgRRuE5MAw=="
+  "url": "https://github.com/A4HK/newswatcher-releases/releases/download/v2.12.0/NewsWatcher-2.12.0-setup.exe",
+  "size": 26042637,
+  "sha256": "d7a94919b5338dcbee4bb0e87cd645a9649f90ea75ce9e3cb627cb0696f0fa43",
+  "notes": "Novedades de la 2.12.0:\n- Instalador mucho más ligero: de 80 a 25 MB.\n- El traductor se descarga la primera vez que traduces en cada idioma (unos 25 MB, con barra de progreso). Después funciona sin internet. Si ya lo tenías, se conserva al actualizar.\n- Nueva sección Aspecto (Preferencias): color de la app, tipo de letra y tamaño de letra del lector.\n- Accesibilidad: «Más contraste», «Reducir animaciones», soporte del alto contraste de Windows y mejores nombres para el Narrador.",
+  "sig": "qqJ+CFGmc+xfdIRp6KnfOhK2BKNixpwqeBsjJl4dBErvutX89++uoBCFRyEtcAK0faUhl4dE6f/qn58WzQTcBQ=="
 }
