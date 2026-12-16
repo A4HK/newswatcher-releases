@@ -1,10 +1,10 @@
 {
   "name": "NewsWatcher",
-  "version": "2.13.0",
+  "version": "2.14.0",
   "date": "2026-12-16",
-  "url": "https://github.com/A4HK/newswatcher-releases/releases/download/v2.13.0/NewsWatcher-2.13.0-setup.exe",
-  "size": 26049262,
-  "sha256": "1b61f8366ad86277ab85fffa123684c18fb112bb7c2236d54689f6e576902e76",
-  "notes": "Novedades de la 2.13.0:\n- En una noticia, la X pasa a ser «Volver». También vuelves con Esc o con el botón lateral del ratón.\n- Puedes llevar el panel a otro monitor arrastrando la barra de arriba, también con una noticia abierta.\n- La vista a pantalla completa tiene X para cerrarla y se puede mover a otro monitor. Ya no se activa sin querer al arrastrar.\n- Nueva opción en Preferencias: «Traducir titulares». Pasa al español los títulos y resúmenes en inglés de las listas.\n- El lector quita los bloques de «noticias relacionadas» y los botones de compartir que salían al final de algunas noticias.\n- Arreglos: la pantalla de «Traduciendo…» ya no impide salir de la noticia, el tutorial ya no tapa la noticia y los botones laterales del ratón ya no descolocan el panel.",
-  "sig": "OUXuv6fxmgRX/bPjg0qfE3X2O9i2QSHzhP0oMzkCsoO9AlglxTJvzQks3kGUvFJMBxPn4l81uFRa7mSIrx9PBA=="
+  "url": "https://github.com/A4HK/newswatcher-releases/releases/download/v2.14.0/NewsWatcher-2.14.0-setup.exe",
+  "size": 26070998,
+  "sha256": "f171c3c10c19f70376cb03e51b6dfe25f4031161de972a518304a2ababf1b8dd",
+  "notes": "Novedades de la 2.14.0:\n- La misma noticia contada por varios medios sale una sola vez, con «+N». En el lector verás «También lo cuentan».\n- El buscador también busca en noticias anteriores. Puedes elegir buscar en la sección o en todas.\n- En Fuentes, «Ordenar secciones»: arrastra las secciones para cambiar el orden, cámbiales el nombre o el icono, o bórralas.\n- Sigue los juegos que esperas con «⋯ → Avisarme cuando salga». Verás una cuenta atrás en las secciones de juegos y un aviso el día que salen.\n- Palabras silenciadas: oculta las noticias que nombran algo que no quieres ver, o tápalas como posible spoiler.\n- En Avisos, «Mis programas»: si sale una vulnerabilidad que afecta a uno de tus programas, la noticia lo indica y te avisa.\n- Al actualizar, la lista se queda donde estabas. Si hay noticias nuevas arriba, aparece «↑ N noticias nuevas».\n- Botón «Escuchar» en el lector: te lee la noticia en voz alta, y puedes cambiar la velocidad y la voz.\n- Pega un enlace con Ctrl+V para leerlo en la app o guardarlo.\n- Una vez al mes te sugiere pausar las fuentes que no abres nunca.\n- Las fuentes que llevan días sin funcionar se marcan en rojo con el motivo y un botón «Probar ahora».",
+  "sig": "Y/uEJn0QC56rss4nGcKG+4klKGQb30Wjld+hFmqJ8MR7WNSI00+SeikwL5JuuXM3dNVNjWByghQxPmWRclXZBw=="
 }
