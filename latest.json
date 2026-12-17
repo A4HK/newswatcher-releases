@@ -1,10 +1,10 @@
 {
   "name": "NewsWatcher",
-  "version": "2.14.1",
+  "version": "2.15.0",
   "date": "2026-12-17",
-  "url": "https://github.com/A4HK/newswatcher-releases/releases/download/v2.14.1/NewsWatcher-2.14.1-setup.exe",
-  "size": 26075259,
-  "sha256": "416912c6c42c29e4b1c813c0d4fa4c06f973b5ff1790779ddf9b84a7c4c3a32a",
-  "notes": "Novedades de la 2.14.1:\n- Al bajar mucho, la lista ya no te devuelve hacia arriba mientras carga más noticias.\n- La lista tampoco se mueve cuando empieza o acaba un directo de Twitch, ni al cerrar el panel.\n- Los juegos de la tienda de Steam ya no vuelven arriba cada hora como si fueran nuevos.\n- La banderita de guardar queda centrada en su círculo.\n- En Preferencias → Aspecto, «Letra del lector» enseña una vista previa que cambia al momento.\n- En Fuentes, Catálogo y Enlaces útiles, abrir un grupo ya no deja un hueco en la otra columna.\n- «Escuchar» ya no se salta párrafos al cambiar la velocidad o la voz.\n- Las copias de seguridad conservan los juegos que sigues en «Próximos lanzamientos».",
-  "sig": "uvtNsRlbmGxdDd99jShkKUmsEWyoYNZB9pOtGz5jc8cCPEEwRSm3PDzyDvu/6qFZDAgJyWf6qw9q63oakk0HCw=="
+  "url": "https://github.com/A4HK/newswatcher-releases/releases/download/v2.15.0/NewsWatcher-2.15.0-setup.exe",
+  "size": 26088563,
+  "sha256": "08e56588a0f44939ea4a87aa244709dfd429a4f380371e3fd986414c28a47066",
+  "notes": "Novedades de la 2.15.0:\n- Las noticias de Google News abren el artículo real: se leen en el lector y traen su imagen.\n- Los directos siguen las vistas Tarjetas, Lista y Ampliada, con la foto del canal, el juego y los espectadores.\n- La fecha de «Próximos lanzamientos» va en una casilla de color, sin tapar el mes.\n- Twitch con chat: el recuadro del canal va bajo el vídeo, a su ancho, y el chat llega hasta abajo. Sin huecos con la ventana ancha.\n- La vista previa de un directo también ocupa todo el ancho del vídeo.\n- Lector: sin avisos de cookies en los artículos, volumen en «Escuchar» y los artículos ya abiertos cargan al momento.",
+  "sig": "QL7Ie4CkDerj3Vgo6eSesB/M+qYRCDJHMjUoruc93WPZMDElbTaSkVXRYkBhAtErMeSrXnYNjxJb+2hNRQOwAA=="
 }
