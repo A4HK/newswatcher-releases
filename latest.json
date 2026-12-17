@@ -1,10 +1,10 @@
 {
   "name": "NewsWatcher",
-  "version": "2.14.0",
-  "date": "2026-12-16",
-  "url": "https://github.com/A4HK/newswatcher-releases/releases/download/v2.14.0/NewsWatcher-2.14.0-setup.exe",
-  "size": 26070998,
-  "sha256": "f171c3c10c19f70376cb03e51b6dfe25f4031161de972a518304a2ababf1b8dd",
-  "notes": "Novedades de la 2.14.0:\n- La misma noticia contada por varios medios sale una sola vez, con «+N». En el lector verás «También lo cuentan».\n- El buscador también busca en noticias anteriores. Puedes elegir buscar en la sección o en todas.\n- En Fuentes, «Ordenar secciones»: arrastra las secciones para cambiar el orden, cámbiales el nombre o el icono, o bórralas.\n- Sigue los juegos que esperas con «⋯ → Avisarme cuando salga». Verás una cuenta atrás en las secciones de juegos y un aviso el día que salen.\n- Palabras silenciadas: oculta las noticias que nombran algo que no quieres ver, o tápalas como posible spoiler.\n- En Avisos, «Mis programas»: si sale una vulnerabilidad que afecta a uno de tus programas, la noticia lo indica y te avisa.\n- Al actualizar, la lista se queda donde estabas. Si hay noticias nuevas arriba, aparece «↑ N noticias nuevas».\n- Botón «Escuchar» en el lector: te lee la noticia en voz alta, y puedes cambiar la velocidad y la voz.\n- Pega un enlace con Ctrl+V para leerlo en la app o guardarlo.\n- Una vez al mes te sugiere pausar las fuentes que no abres nunca.\n- Las fuentes que llevan días sin funcionar se marcan en rojo con el motivo y un botón «Probar ahora».",
-  "sig": "Y/uEJn0QC56rss4nGcKG+4klKGQb30Wjld+hFmqJ8MR7WNSI00+SeikwL5JuuXM3dNVNjWByghQxPmWRclXZBw=="
+  "version": "2.14.1",
+  "date": "2026-12-17",
+  "url": "https://github.com/A4HK/newswatcher-releases/releases/download/v2.14.1/NewsWatcher-2.14.1-setup.exe",
+  "size": 26075259,
+  "sha256": "416912c6c42c29e4b1c813c0d4fa4c06f973b5ff1790779ddf9b84a7c4c3a32a",
+  "notes": "Novedades de la 2.14.1:\n- Al bajar mucho, la lista ya no te devuelve hacia arriba mientras carga más noticias.\n- La lista tampoco se mueve cuando empieza o acaba un directo de Twitch, ni al cerrar el panel.\n- Los juegos de la tienda de Steam ya no vuelven arriba cada hora como si fueran nuevos.\n- La banderita de guardar queda centrada en su círculo.\n- En Preferencias → Aspecto, «Letra del lector» enseña una vista previa que cambia al momento.\n- En Fuentes, Catálogo y Enlaces útiles, abrir un grupo ya no deja un hueco en la otra columna.\n- «Escuchar» ya no se salta párrafos al cambiar la velocidad o la voz.\n- Las copias de seguridad conservan los juegos que sigues en «Próximos lanzamientos».",
+  "sig": "uvtNsRlbmGxdDd99jShkKUmsEWyoYNZB9pOtGz5jc8cCPEEwRSm3PDzyDvu/6qFZDAgJyWf6qw9q63oakk0HCw=="
 }
