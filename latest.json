@@ -1,10 +1,10 @@
 {
   "name": "NewsWatcher",
-  "version": "2.15.1",
+  "version": "2.16.0",
   "date": "2026-12-18",
-  "url": "https://github.com/A4HK/newswatcher-releases/releases/download/v2.15.1/NewsWatcher-2.15.1-setup.exe",
-  "size": 26094444,
-  "sha256": "ef625131621567aa9aaeb4eee269d3fb34f6ad1cd89d452d39e9334fcdd6768d",
-  "notes": "Novedades de la 2.15.1:\n- Vista Lista: cada noticia lleva su imagen pequeña a la izquierda, en todas las secciones (en Pisos, con el precio encima).\n- Mis series: las imágenes de los capítulos se ven grandes en la vista Ampliada.\n- Próximamente: la tira es compacta y, al pulsar un aviso, se despliega con el texto entero y «Ver la fuente».\n- «Ver todos» es ahora un botón con el número de avisos, y los que faltaban aparecen con una pequeña animación.\n- Vista previa de un directo de Twitch: el recuadro del canal ocupa todo el ancho del vídeo.\n- Arreglado el enlace de los «juegos misterio» gratis de Epic.",
-  "sig": "PJdxJ1NTH/9Y4o4/Y0tZfW1eRaycoboHOEw6MKn11HHa+L5j2+sr9GFb2tOLjIAOD4G3W9FVum0Z8u7PpL8PCA=="
+  "url": "https://github.com/A4HK/newswatcher-releases/releases/download/v2.16.0/NewsWatcher-2.16.0-setup.exe",
+  "size": 26122814,
+  "sha256": "1ef3ebba396c0f30a5a3e040dcec42b157c290de6e875ae3b7f1262dbadabfd2",
+  "notes": "Novedades de la 2.16.0:\n- Anime en «Mis series»: sigue un anime y te avisa de cada capítulo nuevo, de las temporadas que se anuncian y de cuando les ponen fecha.\n- La lista «Siguiendo» de «Mis series» es más compacta y tiene filtro.\n- Las imágenes de «Mis series» se ven grandes y nítidas, y ya no salen capítulos repetidos de series que dejaste de seguir.\n- Con zoom, los avisos, los menús y los botones quedan en su sitio y funcionan a cualquier tamaño.\n- La app ya no se queda colgada al cerrarla, tampoco justo después de actualizar.\n- Pulsar varias veces el icono ya no abre varias copias: se abre el panel de la que ya está abierta.\n- Tras actualizar, la app se ve bien a la primera, sin tener que recargar.\n- En pisos y garajes, los datos largos (como «Acceso») ya no se salen de su caja.\n- «Ver todos» en «Próximamente» ya no hace parpadear la lista.",
+  "sig": "v+VNQ/4WW1ZYtVBRmwcs3t1B3Hyfr/PncD/hZKXQARVt0ul0ONvhdbjaxzDrE12PJKlU7XpvDWi1szUX5C+JAg=="
 }
