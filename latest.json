@@ -1,10 +1,10 @@
 {
   "name": "NewsWatcher",
-  "version": "2.15.0",
-  "date": "2026-12-17",
-  "url": "https://github.com/A4HK/newswatcher-releases/releases/download/v2.15.0/NewsWatcher-2.15.0-setup.exe",
-  "size": 26088563,
-  "sha256": "08e56588a0f44939ea4a87aa244709dfd429a4f380371e3fd986414c28a47066",
-  "notes": "Novedades de la 2.15.0:\n- Las noticias de Google News abren el artículo real: se leen en el lector y traen su imagen.\n- Los directos siguen las vistas Tarjetas, Lista y Ampliada, con la foto del canal, el juego y los espectadores.\n- La fecha de «Próximos lanzamientos» va en una casilla de color, sin tapar el mes.\n- Twitch con chat: el recuadro del canal va bajo el vídeo, a su ancho, y el chat llega hasta abajo. Sin huecos con la ventana ancha.\n- La vista previa de un directo también ocupa todo el ancho del vídeo.\n- Lector: sin avisos de cookies en los artículos, volumen en «Escuchar» y los artículos ya abiertos cargan al momento.",
-  "sig": "QL7Ie4CkDerj3Vgo6eSesB/M+qYRCDJHMjUoruc93WPZMDElbTaSkVXRYkBhAtErMeSrXnYNjxJb+2hNRQOwAA=="
+  "version": "2.15.1",
+  "date": "2026-12-18",
+  "url": "https://github.com/A4HK/newswatcher-releases/releases/download/v2.15.1/NewsWatcher-2.15.1-setup.exe",
+  "size": 26094444,
+  "sha256": "ef625131621567aa9aaeb4eee269d3fb34f6ad1cd89d452d39e9334fcdd6768d",
+  "notes": "Novedades de la 2.15.1:\n- Vista Lista: cada noticia lleva su imagen pequeña a la izquierda, en todas las secciones (en Pisos, con el precio encima).\n- Mis series: las imágenes de los capítulos se ven grandes en la vista Ampliada.\n- Próximamente: la tira es compacta y, al pulsar un aviso, se despliega con el texto entero y «Ver la fuente».\n- «Ver todos» es ahora un botón con el número de avisos, y los que faltaban aparecen con una pequeña animación.\n- Vista previa de un directo de Twitch: el recuadro del canal ocupa todo el ancho del vídeo.\n- Arreglado el enlace de los «juegos misterio» gratis de Epic.",
+  "sig": "PJdxJ1NTH/9Y4o4/Y0tZfW1eRaycoboHOEw6MKn11HHa+L5j2+sr9GFb2tOLjIAOD4G3W9FVum0Z8u7PpL8PCA=="
 }
