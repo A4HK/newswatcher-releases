@@ -1,10 +1,10 @@
 {
   "name": "NewsWatcher",
-  "version": "2.18.1",
+  "version": "2.19.1",
   "date": "2026-12-22",
-  "url": "https://github.com/A4HK/newswatcher-releases/releases/download/v2.18.1/NewsWatcher-2.18.1-setup.exe",
-  "size": 26125665,
-  "sha256": "a7f033ade264b58999e8735e23d370f5cd902c5daf97e1af1aa079c8855e60e3",
-  "notes": "Novedades de la 2.18.1:\n- Nuevo diseño: secciones arriba como texto, noticias sin cajas, la primera noticia a lo grande como portada y las fechas de «Próximamente» en forma de entrada.\n- En Preferencias → Aspecto puedes elegir el fondo (casi negro, burdeos o intenso) y un color a tu gusto.\n- Interruptor para activar o desactivar cada sección y cada búsqueda de pisos, garajes y empleo, sin borrarlas.\n- Catálogo: más webs de videojuegos en Enlaces útiles y HLTV en Gaming.\n- Arreglado: importar una copia ya no vuelve a mostrar como nuevas las temporadas de anime que ya estaban anunciadas.\n- Arreglado: el tutorial oscurece bien el resto de la pantalla.",
-  "sig": "qF3TtAS7nJtWTZwVCshtmUz9Gp1aylEm11Gssmo1qnZgLpROrjDOYOjT62CwJXCF24hCJYsivHMIS3dQbNw/CA=="
+  "url": "https://github.com/A4HK/newswatcher-releases/releases/download/v2.19.1/NewsWatcher-2.19.1-setup.exe",
+  "size": 26127092,
+  "sha256": "dedd1d6c6d27d9aee87263b7a2472adde1fb8f152eff5cd431bf8f29f4eac8e8",
+  "notes": "Novedades de la 2.19.1:\n- Fondo con vida: la luz sale de la foto de la portada y cambia con cada sección. En Preferencias → Aspecto puedes elegir Ambiente, Luz fija o Liso.\n- La vista completa usa todo el ancho de la pantalla: más noticias, más avisos en «Próximamente» y más secciones en «Lo último de cada sección».\n- Filtros de pisos y garajes más claros, en una sola fila.\n- El tick de «Marcar sección como leída» marca toda la sección, también las noticias anteriores, y después sirve para deshacerlo.",
+  "sig": "7ATFaLvVCW7edw27UaKbxsTy4SIgQY4vbMFb5ETMs8FZ+GKtleZn5G2/HSMf2Pu141c7TWIUMCUl/H4tNT4fAQ=="
 }
