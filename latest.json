@@ -1,10 +1,10 @@
 {
   "name": "NewsWatcher",
-  "version": "2.16.1",
-  "date": "2026-12-21",
-  "url": "https://github.com/A4HK/newswatcher-releases/releases/download/v2.16.1/NewsWatcher-2.16.1-setup.exe",
-  "size": 26122204,
-  "sha256": "6f5044599fa77b83d2bfc12c3f99a9ef1b972ca33a81fcd256b38996188eefb9",
-  "notes": "Novedades de la 2.16.1:\n- El Catálogo es mucho más corto: cada tema sale una sola vez (antes, uno en español y otro en inglés) y las fuentes repetidas salen una vez.\n- Selector de idioma en el Catálogo: Español, Inglés o Los dos. El buscador sigue buscando en todos.\n- Mis fuentes y el Catálogo se ven en baldosas: caben de un vistazo y la que abres se despliega a lo ancho.\n- Nuevo lápiz al final de la barra de secciones para ordenarlas, cambiarles el nombre o el icono.",
-  "sig": "+agW8//iAXc4rO+lW8+seQsqF2+2LjTeNE1ypKcSmFlHM27R/xvpNViq/epDMgmIq1jWA8tPC8QQR+mnaXIbAw=="
+  "version": "2.18.1",
+  "date": "2026-12-22",
+  "url": "https://github.com/A4HK/newswatcher-releases/releases/download/v2.18.1/NewsWatcher-2.18.1-setup.exe",
+  "size": 26125665,
+  "sha256": "a7f033ade264b58999e8735e23d370f5cd902c5daf97e1af1aa079c8855e60e3",
+  "notes": "Novedades de la 2.18.1:\n- Nuevo diseño: secciones arriba como texto, noticias sin cajas, la primera noticia a lo grande como portada y las fechas de «Próximamente» en forma de entrada.\n- En Preferencias → Aspecto puedes elegir el fondo (casi negro, burdeos o intenso) y un color a tu gusto.\n- Interruptor para activar o desactivar cada sección y cada búsqueda de pisos, garajes y empleo, sin borrarlas.\n- Catálogo: más webs de videojuegos en Enlaces útiles y HLTV en Gaming.\n- Arreglado: importar una copia ya no vuelve a mostrar como nuevas las temporadas de anime que ya estaban anunciadas.\n- Arreglado: el tutorial oscurece bien el resto de la pantalla.",
+  "sig": "qF3TtAS7nJtWTZwVCshtmUz9Gp1aylEm11Gssmo1qnZgLpROrjDOYOjT62CwJXCF24hCJYsivHMIS3dQbNw/CA=="
 }
