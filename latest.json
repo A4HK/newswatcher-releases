@@ -1,10 +1,10 @@
 {
   "name": "NewsWatcher",
-  "version": "2.16.0",
-  "date": "2026-12-18",
-  "url": "https://github.com/A4HK/newswatcher-releases/releases/download/v2.16.0/NewsWatcher-2.16.0-setup.exe",
-  "size": 26122814,
-  "sha256": "1ef3ebba396c0f30a5a3e040dcec42b157c290de6e875ae3b7f1262dbadabfd2",
-  "notes": "Novedades de la 2.16.0:\n- Anime en «Mis series»: sigue un anime y te avisa de cada capítulo nuevo, de las temporadas que se anuncian y de cuando les ponen fecha.\n- La lista «Siguiendo» de «Mis series» es más compacta y tiene filtro.\n- Las imágenes de «Mis series» se ven grandes y nítidas, y ya no salen capítulos repetidos de series que dejaste de seguir.\n- Con zoom, los avisos, los menús y los botones quedan en su sitio y funcionan a cualquier tamaño.\n- La app ya no se queda colgada al cerrarla, tampoco justo después de actualizar.\n- Pulsar varias veces el icono ya no abre varias copias: se abre el panel de la que ya está abierta.\n- Tras actualizar, la app se ve bien a la primera, sin tener que recargar.\n- En pisos y garajes, los datos largos (como «Acceso») ya no se salen de su caja.\n- «Ver todos» en «Próximamente» ya no hace parpadear la lista.",
-  "sig": "v+VNQ/4WW1ZYtVBRmwcs3t1B3Hyfr/PncD/hZKXQARVt0ul0ONvhdbjaxzDrE12PJKlU7XpvDWi1szUX5C+JAg=="
+  "version": "2.16.1",
+  "date": "2026-12-21",
+  "url": "https://github.com/A4HK/newswatcher-releases/releases/download/v2.16.1/NewsWatcher-2.16.1-setup.exe",
+  "size": 26122204,
+  "sha256": "6f5044599fa77b83d2bfc12c3f99a9ef1b972ca33a81fcd256b38996188eefb9",
+  "notes": "Novedades de la 2.16.1:\n- El Catálogo es mucho más corto: cada tema sale una sola vez (antes, uno en español y otro en inglés) y las fuentes repetidas salen una vez.\n- Selector de idioma en el Catálogo: Español, Inglés o Los dos. El buscador sigue buscando en todos.\n- Mis fuentes y el Catálogo se ven en baldosas: caben de un vistazo y la que abres se despliega a lo ancho.\n- Nuevo lápiz al final de la barra de secciones para ordenarlas, cambiarles el nombre o el icono.",
+  "sig": "+agW8//iAXc4rO+lW8+seQsqF2+2LjTeNE1ypKcSmFlHM27R/xvpNViq/epDMgmIq1jWA8tPC8QQR+mnaXIbAw=="
 }
