@@ -1,10 +1,10 @@
 {
   "name": "NewsWatcher",
-  "version": "2.19.1",
+  "version": "2.20.0",
   "date": "2026-12-22",
-  "url": "https://github.com/A4HK/newswatcher-releases/releases/download/v2.19.1/NewsWatcher-2.19.1-setup.exe",
-  "size": 26127092,
-  "sha256": "dedd1d6c6d27d9aee87263b7a2472adde1fb8f152eff5cd431bf8f29f4eac8e8",
-  "notes": "Novedades de la 2.19.1:\n- Fondo con vida: la luz sale de la foto de la portada y cambia con cada sección. En Preferencias → Aspecto puedes elegir Ambiente, Luz fija o Liso.\n- La vista completa usa todo el ancho de la pantalla: más noticias, más avisos en «Próximamente» y más secciones en «Lo último de cada sección».\n- Filtros de pisos y garajes más claros, en una sola fila.\n- El tick de «Marcar sección como leída» marca toda la sección, también las noticias anteriores, y después sirve para deshacerlo.",
-  "sig": "7ATFaLvVCW7edw27UaKbxsTy4SIgQY4vbMFb5ETMs8FZ+GKtleZn5G2/HSMf2Pu141c7TWIUMCUl/H4tNT4fAQ=="
+  "url": "https://github.com/A4HK/newswatcher-releases/releases/download/v2.20.0/NewsWatcher-2.20.0-setup.exe",
+  "size": 26132108,
+  "sha256": "ab75a34a50894c68657ef5f101a1382db074f01a515f619bb956d68fbbe5b352",
+  "notes": "Novedades de la 2.20.0:\n- Buscar inmuebles: puedes elegir varios tipos de vivienda a la vez, como piso y casa, o ático y dúplex. También en el filtro «Tipo» de la sección Pisos.\n- El garaje se elige solo en «Inmueble»; ya no sale repetido entre los tipos de vivienda.\n- Los áticos y estudios de Fotocasa ya no salen como pisos.\n- Arreglado el fondo «Liso», que podía dejar una foto detrás de la app.",
+  "sig": "5UQoLyIG7h7FBu8uPM1emRpHRcgIIrQtGZL2fbNCC1/pRsA+zmOBhzg4kPBzxAKgW5K/1jAo6LRIur+t+hMKBg=="
 }
