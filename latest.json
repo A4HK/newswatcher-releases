@@ -1,10 +1,10 @@
 {
   "name": "NewsWatcher",
-  "version": "2.20.0",
+  "version": "2.20.1",
   "date": "2026-12-22",
-  "url": "https://github.com/A4HK/newswatcher-releases/releases/download/v2.20.0/NewsWatcher-2.20.0-setup.exe",
-  "size": 26132108,
-  "sha256": "ab75a34a50894c68657ef5f101a1382db074f01a515f619bb956d68fbbe5b352",
-  "notes": "Novedades de la 2.20.0:\n- Buscar inmuebles: puedes elegir varios tipos de vivienda a la vez, como piso y casa, o ático y dúplex. También en el filtro «Tipo» de la sección Pisos.\n- El garaje se elige solo en «Inmueble»; ya no sale repetido entre los tipos de vivienda.\n- Los áticos y estudios de Fotocasa ya no salen como pisos.\n- Arreglado el fondo «Liso», que podía dejar una foto detrás de la app.",
-  "sig": "5UQoLyIG7h7FBu8uPM1emRpHRcgIIrQtGZL2fbNCC1/pRsA+zmOBhzg4kPBzxAKgW5K/1jAo6LRIur+t+hMKBg=="
+  "url": "https://github.com/A4HK/newswatcher-releases/releases/download/v2.20.1/NewsWatcher-2.20.1-setup.exe",
+  "size": 26135532,
+  "sha256": "a443fb977a9fdcf7cbd0d9ff1f49af7cc736c56f8ef887b689271b299b20009a",
+  "notes": "Novedades de la 2.20.1:\n- Guardadas: los pisos, garajes, ofertas de empleo y capítulos guardados conservan su ficha aunque dejen de salir en las noticias. Lo que ya tenías guardado no cambia.",
+  "sig": "vym+/95qSGXq5ufgR1/jufbUegqDIgMHUrl853n1fdJUaBFe1BKwk4UR+G85pSh4+4ux89I/hsZOcCkiZKx6Cw=="
 }
