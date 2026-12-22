@@ -1,10 +1,10 @@
 {
   "name": "NewsWatcher",
-  "version": "2.20.1",
+  "version": "2.20.2",
   "date": "2026-12-22",
-  "url": "https://github.com/A4HK/newswatcher-releases/releases/download/v2.20.1/NewsWatcher-2.20.1-setup.exe",
-  "size": 26135532,
-  "sha256": "a443fb977a9fdcf7cbd0d9ff1f49af7cc736c56f8ef887b689271b299b20009a",
-  "notes": "Novedades de la 2.20.1:\n- Guardadas: los pisos, garajes, ofertas de empleo y capítulos guardados conservan su ficha aunque dejen de salir en las noticias. Lo que ya tenías guardado no cambia.",
-  "sig": "vym+/95qSGXq5ufgR1/jufbUegqDIgMHUrl853n1fdJUaBFe1BKwk4UR+G85pSh4+4ux89I/hsZOcCkiZKx6Cw=="
+  "url": "https://github.com/A4HK/newswatcher-releases/releases/download/v2.20.2/NewsWatcher-2.20.2-setup.exe",
+  "size": 26133361,
+  "sha256": "b64c4eb5e575aa4206f094b622e169afd859087bf6f70f36db24b0be7b95f2d0",
+  "notes": "Novedades de la 2.20.2:\n- La noticia de portada ya no se queda aplastada en ventana ancha cuando hay tres noticias o menos.\n- En pantalla estrecha: la vista Lista, los Ajustes y el filtro «Tipo» de vivienda ya no se salen por un lado.\n- Se ven enteros los nombres y avisos que se cortaban en Mis fuentes y Mis series.",
+  "sig": "/wHWOYMZFe2rW6X0ky7Io6bqBw+CkOQHMHxmkqDkmycpn/bwRjAsNT/6R+cSgb5bJlL75gB4HMHe6Et+6EIuBw=="
 }
