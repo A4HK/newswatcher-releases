@@ -1,29 +1,123 @@
-# NewsWatcher
+<p align="center"><img src="imagenes/portada.jpg" width="830" alt="NewsWatcher: tus noticias, junto al reloj de Windows. El panel de la app abierto en la sección Hoy"></p>
 
-Lector de noticias para Windows en la bandeja del sistema: un panel lateral con tus fuentes (RSS, YouTube, Reddit, Twitch, Steam…), lector integrado, avisos y copias de seguridad. Todo funciona en local, en tu PC.
+<p align="center"><a href="../../releases/latest"><img src="imagenes/descargar.png" width="290" alt="Descargar gratis para Windows 10 y 11"></a></p>
 
-Este repositorio **solo contiene los instaladores** (en [Releases](../../releases)). El código fuente no es público.
+NewsWatcher es una app gratuita para Windows, en español. Reúne las webs, los canales y los juegos que sigues, elige lo importante del día y lo enseña en un panel que se abre desde el icono junto al reloj o con <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>N</kbd>. Sin cuentas y sin publicidad.
+
+[Cómo es](#cómo-es) · [Qué puedes seguir](#qué-puedes-seguir) · [Privacidad](#privacidad) · [Instalar](#instalar) · [Novedades de cada versión](../../releases)
+
+## Cómo es
+
+<img src="imagenes/demo.gif" width="830" alt="El panel se abre desde el icono, se recorre la sección Hoy, se abre una noticia, se subraya una frase con una nota y se busca con Ctrl+K">
+
+<sub>Las imágenes son de la versión 2.24.0, con noticias, medios y juegos inventados.</sub>
+
+### «Hoy» elige unas diez noticias y te dice por qué
+
+Porque la cuentan varios medios, porque es de una serie que sigues o porque pediste más de ese tema. Cuando llegas al final, ya estás al día. Si prefieres verlo todo, está «Todas».
+
+<img src="imagenes/hoy.jpg" width="830" alt="Sección Hoy con diez noticias y el motivo de cada una">
+
+### Reglas que se leen como frases
+
+Si una noticia dice algo o viene de una fuente, se destaca, te avisa, se guarda, se tapa o no sale. Se crean desde los tres puntos de cualquier noticia.
+
+<img src="imagenes/reglas.jpg" width="830" alt="Cuatro reglas: una guarda, otra destaca, otra oculta y otra tapa la noticia hasta que pulses Mostrar">
+
+### Leer, guardar y no perder un precio
+
+<table>
+<tr>
+<td width="50%" valign="top"><img src="imagenes/lector.jpg" alt="Lector con una frase subrayada y una nota"></td>
+<td width="50%" valign="top"><img src="imagenes/juegos.jpg" alt="Lista de deseos con tres juegos y su precio, y próximos lanzamientos con su fecha"></td>
+</tr>
+<tr>
+<td valign="top"><b>El artículo entero, en la app.</b> Lo que guardas se queda en tu PC con sus fotos, aunque la web lo borre. Puedes subrayar, poner notas y etiquetas, y exportarlo a Markdown.</td>
+<td valign="top"><b>Lista de deseos y lanzamientos.</b> Te avisa cuando un juego baja de precio en Steam y te enseña cuánto falta para cada estreno.</td>
+</tr>
+</table>
+
+### Y además
+
+- **Buscar:** <kbd>Ctrl</kbd>+<kbd>K</kbd> lleva a cualquier noticia, sección, fuente o ajuste. El buscador encuentra también el texto de lo que has abierto.
+- **Traducir** entre español e inglés, sin que el texto salga de tu PC.
+- **Escuchar** las noticias con las voces de Windows.
+- **Vídeos** que siguen en una esquina mientras miras otras noticias.
+- **Copias de seguridad** de tus fuentes y preferencias.
+
+## Qué puedes seguir
+
+Pega una dirección y la app detecta cómo seguirla, o elige entre unas 1.500 fuentes comprobadas del catálogo.
+
+| Qué sigues | Qué te llega |
+|---|---|
+| **Webs y blogs** | Artículos nuevos, también de muchas webs sin RSS |
+| **YouTube y Twitch** | Vídeos nuevos, directos y chat |
+| **Reddit y Telegram** | Lo nuevo de comunidades y canales públicos |
+| **Cualquier tema** | Lo que publique Google News sobre esa palabra |
+| **Steam** | Novedades de tus juegos, ofertas y lista de deseos |
+| **Series y anime** | Capítulos y estrenos |
+| **Tus programas** | Avisos de sus fallos de seguridad |
+| **Pisos y empleo** | Anuncios y ofertas nuevos de tus búsquedas |
+
+Si vienes de otro lector, puedes importar tu archivo OPML o tus suscripciones de YouTube.
+
+## Privacidad
+
+No hay cuentas, ni servidor propio, ni estadísticas de uso. Quien hace la app no recibe nada de lo que lees, buscas o guardas: todo queda en tu usuario de Windows. Al desinstalar, la app pregunta si quieres borrar también tus datos.
+
+La lista de tus programas instalados se lee para avisarte de sus fallos y no se envía a nadie.
+
+<details>
+<summary><b>Con qué webs habla y qué reciben</b></summary>
+
+<br>
+
+| Web | Cuándo | Qué recibe |
+|---|---|---|
+| Las que sigues | Al traer noticias, fotos y logos, y al abrir una noticia | La visita, como desde un navegador |
+| Google News | Si sigues un tema | Las palabras del tema |
+| Steam y CheapShark | Si sigues un juego o su precio | Qué juego es |
+| TVmaze y AniList | Si sigues series o anime | El título que buscas y las series que sigues |
+| YouTube y Twitch | Al ver un vídeo, un directo o su chat, y para saber si un canal emite | El canal o el vídeo. El chat carga también emoticonos de 7TV, BetterTTV y FrankerFaceZ |
+| pisos.com, Fotocasa, Habitaclia y portales de empleo | Solo si creas una búsqueda | La zona o el puesto, y los filtros |
+| GitHub | Al arrancar y una vez al día, para saber si hay versión nueva. Se puede desactivar | La consulta de la versión |
+| GitHub y Mozilla | Solo al descargar el traductor | La descarga |
+| Hugging Face y PyPI | Solo al descargar la agrupación de noticias repetidas, que es opcional | La descarga |
+
+Como en cualquier navegador, las webs que visita la app ven tu dirección de Internet. Las páginas y los vídeos se muestran con WebView2, de Microsoft, y cada web tiene su propia política de privacidad.
+
+</details>
 
 ## Instalar
 
-1. Descarga `NewsWatcher-<versión>-setup.exe` de la última release.
-2. Ejecútalo (no necesita permisos de administrador).
-3. Requisitos: Windows 10 (1809) o superior y WebView2 Runtime (viene con Windows 11; si falta, la app te lo indica).
+1. Descarga `NewsWatcher-<versión>-setup.exe` de la [última versión](../../releases/latest).
+2. Ábrelo. No necesita permisos de administrador.
+3. Windows puede mostrar «Windows protegió su PC» o «Publicador desconocido», porque el instalador no está firmado con un certificado. Pulsa **Más información** y **Ejecutar de todas formas**.
 
-### Aviso de Windows (SmartScreen)
+Necesita Windows 10 (1809) o posterior y WebView2 Runtime, que ya viene con Windows 11. Si falta, la app te lo indica.
 
-El ejecutable **no está firmado** con un certificado de código, así que Windows puede mostrar «Windows protegió su PC» o «Publicador desconocido». Para instalarlo: **Más información → Ejecutar de todas formas**. Comprueba antes que el SHA-256 del fichero coincide con el de `latest.json` de la release:
+<details>
+<summary><b>Comprobar el archivo antes de abrirlo</b></summary>
+
+<br>
+
+El SHA-256 del instalador tiene que coincidir con el de `latest.json`, que está en la misma versión:
 
 ```powershell
 Get-FileHash .\NewsWatcher-<versión>-setup.exe -Algorithm SHA256
 ```
 
+</details>
+
 ## Actualizaciones
 
-La app comprueba `latest.json` al arrancar y cada 24 h (se puede desactivar en ⚙ → Acerca de). Ese fichero va **firmado con Ed25519**; la app solo instala una versión nueva si la firma es válida con la clave pública que lleva dentro y el SHA-256 del instalador descargado coincide. Si algo no cuadra, no se instala nada.
+La app busca versiones nuevas al arrancar y cada 24 horas. Se puede desactivar en ⚙ → Acerca de. Cada actualización va firmada con Ed25519: si la firma o el SHA-256 no coinciden, no se instala nada.
 
 ## Licencia
 
-Freeware: gratis para uso personal. Se proporciona **«tal cual», sin garantías de ningún tipo**; el autor no se hace responsable de daños o pérdidas derivados de su uso. Prohibido redistribuirlo modificado o hacer ingeniería inversa.
+Gratis para uso personal. Se ofrece **tal cual, sin garantías de ningún tipo**, y el autor no se hace responsable de daños o pérdidas derivados de su uso. No se puede redistribuir modificado ni hacerle ingeniería inversa.
+
+Este repositorio contiene solo los instaladores. El código fuente no es público.
 
 © A4HK
