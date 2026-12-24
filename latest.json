@@ -1,10 +1,10 @@
 {
   "name": "NewsWatcher",
-  "version": "2.20.2",
-  "date": "2026-12-22",
-  "url": "https://github.com/A4HK/newswatcher-releases/releases/download/v2.20.2/NewsWatcher-2.20.2-setup.exe",
-  "size": 26133361,
-  "sha256": "b64c4eb5e575aa4206f094b622e169afd859087bf6f70f36db24b0be7b95f2d0",
-  "notes": "Novedades de la 2.20.2:\n- La noticia de portada ya no se queda aplastada en ventana ancha cuando hay tres noticias o menos.\n- En pantalla estrecha: la vista Lista, los Ajustes y el filtro «Tipo» de vivienda ya no se salen por un lado.\n- Se ven enteros los nombres y avisos que se cortaban en Mis fuentes y Mis series.",
-  "sig": "/wHWOYMZFe2rW6X0ky7Io6bqBw+CkOQHMHxmkqDkmycpn/bwRjAsNT/6R+cSgb5bJlL75gB4HMHe6Et+6EIuBw=="
+  "version": "2.24.0",
+  "date": "2026-12-24",
+  "url": "https://github.com/A4HK/newswatcher-releases/releases/download/v2.24.0/NewsWatcher-2.24.0-setup.exe",
+  "size": 27150972,
+  "sha256": "58e6d71da03883272fb0046ebe65d1d774472f83c48f62ac46784ec5fd2ace08",
+  "notes": "Novedades desde la 2.20.2:\n- Hoy: una portada con lo más importante del día, elegido entre todas tus secciones, y el motivo de cada noticia.\n- Reglas: si una noticia dice algo o viene de una fuente, se destaca, te avisa, se guarda, se tapa o se oculta. Están en Ajustes → Reglas y también se crean desde los tres puntos de una noticia.\n- Más así y Menos así: dile a la app qué quieres ver más o menos en «Hoy».\n- Guardadas para siempre: el artículo entero y sus fotos se quedan en tu PC, aunque la web lo borre. Puedes subrayar, poner notas y etiquetas, y exportarlo a Markdown.\n- Buscar mejor: Ctrl+K lleva a cualquier sección, fuente o ajuste, y el buscador encuentra también el texto de los artículos que has abierto.\n- Vídeos: siguen en una esquina mientras miras otras noticias, y los de YouTube continúan por donde ibas.\n- Lista de deseos: te avisa cuando un juego baja de precio en Steam.\n- Avisos de Windows con imagen, en tres estilos, y con botones.\n- Lector con la foto arriba, y vista Lista con el precio y la rebaja de cada oferta a la vista.\n- Animaciones nuevas en toda la app, que se pueden reducir en Aspecto.\n- Mejor con teclado y con lector de pantalla.\n- Agrupar la misma noticia de varios medios, también entre idiomas. Es opcional y descarga 390 MB.\n- Si una versión nueva no arranca, la app vuelve sola a la anterior. Funciona desde esta versión.\n- Unos 80 fallos corregidos. Entre ellos, los precios de 1.000 € o más, que perdían los miles.\n\nImportante: las copias de seguridad hechas con esta versión no se pueden importar en la 2.20.2 ni en las anteriores.",
+  "sig": "GVHlDFnCLWJesW7VZRF1seR/cLVSWouDadBubBOb3yX0oIXA1TzgsV0nJ555Y2XQaLG6wmc7bVnm6+e8FWLlDg=="
 }
