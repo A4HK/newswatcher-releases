@@ -1,10 +1,10 @@
 {
   "name": "NewsWatcher",
-  "version": "3.0.3",
+  "version": "3.0.4",
   "date": "2026-12-24",
-  "url": "https://github.com/A4HK/newswatcher-releases/releases/download/v3.0.3/NewsWatcher-3.0.3-setup.exe",
-  "size": 30638476,
-  "sha256": "53e6dce35e917e39d502c5902dcb0724ff66853f894aad5af40201ecc70ac5a8",
-  "notes": "Novedades desde la 2.24.0:\n- En español y en inglés. Se elige en Ajustes → Preferencias.\n- Primer arranque nuevo: marcas tus temas y entras en cuanto llegan las primeras noticias. También puedes ver un ejemplo sin configurar nada.\n- Seguir una historia: junta en una cronología lo que se publica sobre ella y te avisa.\n- Lista para escuchar: varias noticias seguidas en voz alta, también las de «Hoy». Hay voces naturales opcionales, que se descargan aparte.\n- PDF y boletines: suéltalos en la ventana y se leen como una noticia más, sin salir de tu PC.\n- Botón para el navegador: guarda en la app la página que estés viendo en Edge o Chrome.\n- Marcar y subrayar con nueve colores, y traducir solo el texto que selecciones.\n- Seguir leyendo: un artículo a medias se abre por donde ibas.\n- Mientras no estabas: si llevas más de un día sin entrar, un resumen de lo importante.\n- Ciberseguridad: ficha de cada vulnerabilidad e indicadores de ataque listos para copiar.\n- Pantalla de ambiente: noticias, directos y estrenos a pantalla completa, para un segundo monitor.\n- Estrenos, capítulos y lanzamientos a tu calendario.\n- Twitch: si no hay nadie en directo, el último directo de cada canal.\n- El lector abre sin tirones, lee mejor foros, blogs y tablas, y se puede cambiar el ancho del panel sin perder el sitio.\n- Decenas de fallos corregidos.\n\nImportante: una copia de seguridad que incluya historias no se puede importar en la 2.24.0 ni en las anteriores.",
-  "sig": "t5YkAlxoDT5mFXxy2pnLW6PF9PlkZHO6833S3M598cUXeV9VbD0XypfXJCHAK48RBFreeMFLDK3Eq/lHLcG/Aw=="
+  "url": "https://github.com/A4HK/newswatcher-releases/releases/download/v3.0.4/NewsWatcher-3.0.4-setup.exe",
+  "size": 30641190,
+  "sha256": "e4cc2823cbe94cffe3255fda081cd3acd5881ad687f969ea23f7947f92473c94",
+  "notes": "Fallos corregidos:\n- Soltar un PDF o un boletín en la ventana no hacía nada. Ya se abre.\n- Botón del navegador: guardar una segunda página desde la misma pestaña no la guardaba.\n- Notas en lo subrayado: si volvías a una nota para seguir escribiendo, lo último se perdía.\n- Lista para escuchar: se quedaba colgada al cambiar la velocidad, la voz o el volumen mientras preparaba el audio, y con 60 noticias no admitía más. Ahora las ya oídas dejan sitio.\n- Algunos PDF con fórmulas o emojis no se abrían.\n- Arrastrar una foto dentro de la app ya no pide que sueltes un PDF.\n- Otros menores en el color de marcar, las fichas de vulnerabilidades, la pantalla de ambiente y los códigos QR.\n\nSi vienes de la 2.24.0 o de una anterior, lo nuevo de la 3.0 está en las notas de la 3.0.3.",
+  "sig": "Hu3k8FcimEjOoWvqJRSKu7Id1InHwfg4RLVem6Vq/5gsio0Ud0V6Gd5/501bZ7ol7A2EP+4ka1ZoCcDe10tTCQ=="
 }
