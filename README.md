@@ -2,7 +2,7 @@
 
 <p align="center"><a href="../../releases/latest"><img src="imagenes/descargar.png" width="290" alt="Descargar gratis para Windows 10 y 11"></a></p>
 
-NewsWatcher es una app gratuita para Windows, en español. Reúne las webs, los canales y los juegos que sigues, elige lo importante del día y lo enseña en un panel que se abre desde el icono junto al reloj o con <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>N</kbd>. Sin cuentas y sin publicidad.
+NewsWatcher es una app gratuita para Windows, en español y en inglés. Reúne las webs, los canales y los juegos que sigues, elige lo importante del día y lo enseña en un panel que se abre desde el icono junto al reloj o con <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>N</kbd>. Sin cuentas y sin publicidad.
 
 [Cómo es](#cómo-es) · [Qué puedes seguir](#qué-puedes-seguir) · [Privacidad](#privacidad) · [Instalar](#instalar) · [Novedades de cada versión](../../releases)
 
@@ -10,7 +10,7 @@ NewsWatcher es una app gratuita para Windows, en español. Reúne las webs, los 
 
 <img src="imagenes/demo.gif" width="830" alt="El panel se abre desde el icono, se recorre la sección Hoy, se abre una noticia, se subraya una frase con una nota y se busca con Ctrl+K">
 
-<sub>Las imágenes son de la versión 2.24.0, con noticias, medios y juegos inventados.</sub>
+<sub>La última versión es la 3.0.3. Las imágenes son de la 2.24.0, con noticias, medios y juegos inventados.</sub>
 
 ### «Hoy» elige unas diez noticias y te dice por qué
 
@@ -32,16 +32,28 @@ Si una noticia dice algo o viene de una fuente, se destaca, te avisa, se guarda,
 <td width="50%" valign="top"><img src="imagenes/juegos.jpg" alt="Lista de deseos con tres juegos y su precio, y próximos lanzamientos con su fecha"></td>
 </tr>
 <tr>
-<td valign="top"><b>El artículo entero, en la app.</b> Lo que guardas se queda en tu PC con sus fotos, aunque la web lo borre. Puedes subrayar, poner notas y etiquetas, y exportarlo a Markdown.</td>
+<td valign="top"><b>El artículo entero, en la app.</b> Lo que guardas se queda en tu PC con sus fotos, aunque la web lo borre. Puedes marcar y subrayar en nueve colores, poner notas y etiquetas, y exportarlo a Markdown.</td>
 <td valign="top"><b>Lista de deseos y lanzamientos.</b> Te avisa cuando un juego baja de precio en Steam y te enseña cuánto falta para cada estreno.</td>
 </tr>
 </table>
 
+### Nuevo en la 3.0
+
+- **Seguir una historia:** junta en una cronología lo que se publica sobre ella y te avisa.
+- **Lista para escuchar:** varias noticias seguidas en voz alta, con las voces de Windows o con otras más naturales que se descargan aparte.
+- **PDF y boletines:** suéltalos en la ventana y se leen como una noticia más, sin salir de tu PC.
+- **Botón para el navegador:** guarda en la app la página que estés viendo en Edge o Chrome.
+- **Seguir leyendo:** un artículo a medias se abre por donde ibas.
+- **Mientras no estabas:** un resumen de lo importante si llevas más de un día sin entrar.
+- **Ciberseguridad:** ficha de cada vulnerabilidad, si afecta a tus programas, e indicadores de ataque listos para copiar.
+- **Pantalla de ambiente:** noticias, directos y estrenos a pantalla completa, para un segundo monitor.
+- **Calendario:** estrenos, capítulos y lanzamientos, en el tuyo.
+- **Primer arranque:** eliges temas y entras en cuanto llegan las primeras noticias, o miras un ejemplo sin configurar nada.
+
 ### Y además
 
 - **Buscar:** <kbd>Ctrl</kbd>+<kbd>K</kbd> lleva a cualquier noticia, sección, fuente o ajuste. El buscador encuentra también el texto de lo que has abierto.
-- **Traducir** entre español e inglés, sin que el texto salga de tu PC.
-- **Escuchar** las noticias con las voces de Windows.
+- **Traducir** entre español e inglés, el artículo entero o solo lo que selecciones, sin que el texto salga de tu PC.
 - **Vídeos** que siguen en una esquina mientras miras otras noticias.
 - **Copias de seguridad** de tus fuentes y preferencias.
 
@@ -82,6 +94,8 @@ La lista de tus programas instalados se lee para avisarte de sus fallos y no se 
 | YouTube y Twitch | Al ver un vídeo, un directo o su chat, y para saber si un canal emite | El canal o el vídeo. El chat carga también emoticonos de 7TV, BetterTTV y FrankerFaceZ |
 | pisos.com, Fotocasa, Habitaclia y portales de empleo | Solo si creas una búsqueda | La zona o el puesto, y los filtros |
 | GitHub | Al arrancar y una vez al día, para saber si hay versión nueva. Se puede desactivar | La consulta de la versión |
+| cve.org y FIRST (y GitHub, si cve.org no contesta) | Al abrir una noticia que nombra una vulnerabilidad | El número de la vulnerabilidad |
+| GitHub y PyPI | Solo al descargar las voces naturales, que son opcionales | La descarga |
 | GitHub y Mozilla | Solo al descargar el traductor | La descarga |
 | Hugging Face y PyPI | Solo al descargar la agrupación de noticias repetidas, que es opcional | La descarga |
 
