@@ -10,7 +10,7 @@ NewsWatcher es una app gratuita para Windows, en español y en inglés. Reúne l
 
 <img src="imagenes/demo.gif" width="830" alt="El panel se abre desde el icono, se recorre la sección Hoy, se abre una noticia, se subraya una frase con una nota y se busca con Ctrl+K">
 
-<sub>La última versión es la 3.1.0. Las imágenes son de la 2.24.0, con noticias, medios y juegos inventados.</sub>
+<sub>La última versión es la 3.1.1. Las imágenes son de la 2.24.0, con noticias, medios y juegos inventados.</sub>
 
 ### «Hoy» elige unas diez noticias y te dice por qué
 
@@ -43,6 +43,9 @@ Si una noticia dice algo o viene de una fuente, se destaca, te avisa, se guarda,
 - **Añadir es más fácil:** vale una dirección a medias o un nombre.
 - **Lector:** los artículos salen más enteros y limpios.
 - <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>G</kbd> guarda en la app la página que estés viendo en Chrome o Edge.
+- **Tus notas, a la vista:** cada una sale debajo de su párrafo, y lo marcado se mantiene al traducir.
+- **Escuchar en español:** las noticias en inglés se pueden oír traducidas.
+- **Seguir historia** también dentro de la noticia abierta, y la pantalla de ambiente pasa hasta 40 noticias.
 
 ### Nuevo en la 3.0
 
