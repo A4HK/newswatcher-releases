@@ -1,10 +1,10 @@
 {
   "name": "NewsWatcher",
-  "version": "3.1.1",
+  "version": "3.1.2",
   "date": "2026-12-25",
-  "url": "https://github.com/A4HK/newswatcher-releases/releases/download/v3.1.1/NewsWatcher-3.1.1-setup.exe",
-  "size": 30758811,
-  "sha256": "38d16e5191c8e231443dad5f440df58ec9196e6670f4e7188e058b6d2143fd44",
-  "notes": "Novedades:\n- La nota que escribes se ve debajo de su párrafo, con un botón para editarla.\n- «Seguir historia» también dentro de la noticia abierta.\n- Al escuchar varias noticias puedes elegir «En español»: las que vienen en inglés se traducen antes de leerlas.\n- La pantalla de ambiente pasa hasta 40 noticias, no solo las de «Hoy».\n\nFallos corregidos:\n- Lo marcado o subrayado se quita desde el mismo recuadro, y marcar otra vez la misma frase ya no apila marcas.\n- Al traducir un artículo, lo marcado se mantiene.\n- Lo guardado con Ctrl+Alt+G sale con su foto y sin restos en el título.\n- En la pantalla de ambiente, los textos de dos noticias ya no se ven uno encima del otro.",
-  "sig": "zHSi+uQn8iarUfAfURnBGvPXNaxNRW9febooqJThuuO4tcW7/wxeT6HL5Ya1QH9eYzEEFgAs5IrpS9i3FzkhBg=="
+  "url": "https://github.com/A4HK/newswatcher-releases/releases/download/v3.1.2/NewsWatcher-3.1.2-setup.exe",
+  "size": 30766405,
+  "sha256": "cfca931f486490ea5ffb9b7538fe53bfd162b2c0d1a0bf78ffde8f2e16508ece",
+  "notes": "Novedades:\n- Catálogo nuevo de Fútbol: los 20 equipos de Primera, cada uno con un botón «Añadir», y además LaLiga, fichajes, femenino, Segunda, Selección, vídeos y pódcasts.\n- «Solo…», en «Fuentes»: de una web de todo el fútbol, quédate con tu equipo o con las palabras que quieras.\n\nFallos corregidos:\n- El panel ya no se abre y se cierra al instante.\n- En la pantalla de ambiente, los botones ya no desaparecen con el ratón encima.\n- Al añadir una fuente con «Nueva sección…» ya puesta vuelve a salir el campo del nombre.\n- «Fuentes» ya no se cierra solo mientras se carga una fuente nueva.\n- El filtro de palabras de una fuente vale también para las webs vigiladas.",
+  "sig": "/MrHt/iynDtxDNzpaScWB6p2U9sW4H9MUtJb0NqwdkMMrXqHpgBAJQ4oVFPMpg+jF30H/67Cm1+BjBI2CP+yBg=="
 }
