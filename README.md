@@ -8,9 +8,9 @@ NewsWatcher es una app gratuita para Windows, en español y en inglés. Reúne l
 
 ## Cómo es
 
-<img src="imagenes/demo.gif" width="830" alt="El panel se abre desde el icono, se recorre la sección Hoy, se abre una noticia, se subraya una frase con una nota y se busca con Ctrl+K">
+<img src="imagenes/demo.gif" width="830" alt="El panel se abre desde el icono, se recorre la sección Hoy, se sigue una historia, se ve una nota bajo su párrafo, se mira el catálogo de fútbol y sale la pantalla de ambiente">
 
-<sub>La última versión es la 3.1.2. Las imágenes son de la 2.24.0, con noticias, medios y juegos inventados.</sub>
+<sub>Las imágenes son de la 3.1.2, la última versión, con noticias, medios, clubes y juegos inventados.</sub>
 
 ### «Hoy» elige unas diez noticias y te dice por qué
 
@@ -18,22 +18,22 @@ Porque la cuentan varios medios, porque es de una serie que sigues o porque pedi
 
 <img src="imagenes/hoy.jpg" width="830" alt="Sección Hoy con diez noticias y el motivo de cada una">
 
-### Reglas que se leen como frases
+### Un catálogo para empezar
 
-Si una noticia dice algo o viene de una fuente, se destaca, te avisa, se guarda, se tapa o no sale. Se crean desde los tres puntos de cualquier noticia.
+Unas 4.100 fuentes comprobadas, ordenadas por temas y con las recomendadas marcadas. En Fútbol van por equipos y cada uno se añade entero de un toque.
 
-<img src="imagenes/reglas.jpg" width="830" alt="Cuatro reglas: una guarda, otra destaca, otra oculta y otra tapa la noticia hasta que pulses Mostrar">
+<img src="imagenes/catalogo.jpg" width="830" alt="Catálogo abierto en Fútbol, con tres fuentes recomendadas y el botón para añadirlas">
 
-### Leer, guardar y no perder un precio
+### Leer, anotar y seguir una historia
 
 <table>
 <tr>
-<td width="50%" valign="top"><img src="imagenes/lector.jpg" alt="Lector con una frase subrayada y una nota"></td>
-<td width="50%" valign="top"><img src="imagenes/juegos.jpg" alt="Lista de deseos con tres juegos y su precio, y próximos lanzamientos con su fecha"></td>
+<td width="50%" valign="top"><img src="imagenes/lector.jpg" alt="Lector con una frase subrayada y su nota debajo del párrafo"></td>
+<td width="50%" valign="top"><img src="imagenes/historia.jpg" alt="Cronología de una historia seguida, con lo publicado cada día"></td>
 </tr>
 <tr>
-<td valign="top"><b>El artículo entero, en la app.</b> Lo que guardas se queda en tu PC con sus fotos, aunque la web lo borre. Puedes marcar y subrayar en nueve colores, poner notas y etiquetas, y exportarlo a Markdown.</td>
-<td valign="top"><b>Lista de deseos y lanzamientos.</b> Te avisa cuando un juego baja de precio en Steam y te enseña cuánto falta para cada estreno.</td>
+<td valign="top"><b>El artículo entero, en la app.</b> Lo que guardas se queda en tu PC con sus fotos, aunque la web lo borre. Subraya en nueve colores, pon notas y etiquetas, y expórtalo a Markdown.</td>
+<td valign="top"><b>Seguir una historia.</b> Junta en una cronología lo que se publica sobre ella y te avisa cuando hay algo nuevo.</td>
 </tr>
 </table>
 
@@ -50,7 +50,6 @@ Si una noticia dice algo o viene de una fuente, se destaca, te avisa, se guarda,
 
 ### Nuevo en la 3.0
 
-- **Seguir una historia:** junta en una cronología lo que se publica sobre ella y te avisa.
 - **Lista para escuchar:** varias noticias seguidas en voz alta, con las voces de Windows o con otras más naturales que se descargan aparte.
 - **PDF y boletines:** suéltalos en la ventana y se leen como una noticia más, sin salir de tu PC.
 - **Botón para el navegador:** guarda en la app la página que estés viendo en Edge o Chrome.
@@ -63,6 +62,7 @@ Si una noticia dice algo o viene de una fuente, se destaca, te avisa, se guarda,
 
 ### Y además
 
+- **Reglas que se leen como frases:** destaca, avisa, guarda, tapa u oculta lo que diga algo o venga de una fuente.
 - **Buscar:** <kbd>Ctrl</kbd>+<kbd>K</kbd> lleva a cualquier noticia, sección, fuente o ajuste. El buscador encuentra también el texto de lo que has abierto.
 - **Traducir** entre español e inglés, el artículo entero o solo lo que selecciones, sin que el texto salga de tu PC.
 - **Vídeos** que siguen en una esquina mientras miras otras noticias.
