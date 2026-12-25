@@ -1,10 +1,10 @@
 {
   "name": "NewsWatcher",
-  "version": "3.1.0",
+  "version": "3.1.1",
   "date": "2026-12-25",
-  "url": "https://github.com/A4HK/newswatcher-releases/releases/download/v3.1.0/NewsWatcher-3.1.0-setup.exe",
-  "size": 30751734,
-  "sha256": "e626b112d01498865907532ff150c462a20990334406ad8569a0b591d4d751d1",
-  "notes": "Novedades:\n- Catálogo nuevo: los temas a un lado y sus fuentes al otro, con el último titular de cada una. Pasa de unas 1.500 a unas 4.100 fuentes, ahora con pódcasts, y las de más prestigio llevan la etiqueta «Recomendada».\n- Añadir una fuente: vale una dirección a medias o un nombre, entiende más webs (Apple Podcasts, iVoox, PyPI, arXiv o Steam, entre otras), dice qué está probando y se puede cancelar.\n- Lector: los artículos salen más enteros y sin restos de la página, y aparecen los pódcasts que antes llegaban vacíos.\n- Ctrl+Alt+G guarda en la app la página que estés viendo en Chrome o Edge.\n- El primer arranque marca solo las fuentes recomendadas.\n\nFallos corregidos:\n- Fuentes del catálogo que ya no daban noticias: tienen otra dirección o se han quitado.",
-  "sig": "vmnrjqZoOM5iQ06MHuBLRf8D6TUMECAloD7GGPrw33gehGV0wSPMwUPJvz5qtQxGaLTrSmEoxSkebdu5M+HFBg=="
+  "url": "https://github.com/A4HK/newswatcher-releases/releases/download/v3.1.1/NewsWatcher-3.1.1-setup.exe",
+  "size": 30758811,
+  "sha256": "38d16e5191c8e231443dad5f440df58ec9196e6670f4e7188e058b6d2143fd44",
+  "notes": "Novedades:\n- La nota que escribes se ve debajo de su párrafo, con un botón para editarla.\n- «Seguir historia» también dentro de la noticia abierta.\n- Al escuchar varias noticias puedes elegir «En español»: las que vienen en inglés se traducen antes de leerlas.\n- La pantalla de ambiente pasa hasta 40 noticias, no solo las de «Hoy».\n\nFallos corregidos:\n- Lo marcado o subrayado se quita desde el mismo recuadro, y marcar otra vez la misma frase ya no apila marcas.\n- Al traducir un artículo, lo marcado se mantiene.\n- Lo guardado con Ctrl+Alt+G sale con su foto y sin restos en el título.\n- En la pantalla de ambiente, los textos de dos noticias ya no se ven uno encima del otro.",
+  "sig": "zHSi+uQn8iarUfAfURnBGvPXNaxNRW9febooqJThuuO4tcW7/wxeT6HL5Ya1QH9eYzEEFgAs5IrpS9i3FzkhBg=="
 }
