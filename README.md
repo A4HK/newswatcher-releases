@@ -10,7 +10,7 @@ NewsWatcher es una app gratuita para Windows, en español y en inglés. Reúne l
 
 <img src="imagenes/demo.gif" width="830" alt="El panel se abre desde el icono, se recorre la sección Hoy, se abre una noticia, se subraya una frase con una nota y se busca con Ctrl+K">
 
-<sub>La última versión es la 3.0.4. Las imágenes son de la 2.24.0, con noticias, medios y juegos inventados.</sub>
+<sub>La última versión es la 3.1.0. Las imágenes son de la 2.24.0, con noticias, medios y juegos inventados.</sub>
 
 ### «Hoy» elige unas diez noticias y te dice por qué
 
@@ -37,6 +37,13 @@ Si una noticia dice algo o viene de una fuente, se destaca, te avisa, se guarda,
 </tr>
 </table>
 
+### Nuevo en la 3.1
+
+- **Catálogo nuevo:** unas 4.100 fuentes comprobadas, con pódcasts, ordenadas por temas, con el último titular de cada una y las recomendadas marcadas.
+- **Añadir es más fácil:** vale una dirección a medias o un nombre.
+- **Lector:** los artículos salen más enteros y limpios.
+- <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>G</kbd> guarda en la app la página que estés viendo en Chrome o Edge.
+
 ### Nuevo en la 3.0
 
 - **Seguir una historia:** junta en una cronología lo que se publica sobre ella y te avisa.
@@ -59,7 +66,7 @@ Si una noticia dice algo o viene de una fuente, se destaca, te avisa, se guarda,
 
 ## Qué puedes seguir
 
-Pega una dirección y la app detecta cómo seguirla, o elige entre unas 1.500 fuentes comprobadas del catálogo.
+Pega una dirección y la app detecta cómo seguirla, o elige entre unas 4.100 fuentes comprobadas del catálogo.
 
 | Qué sigues | Qué te llega |
 |---|---|
@@ -88,6 +95,8 @@ La lista de tus programas instalados se lee para avisarte de sus fallos y no se 
 | Web | Cuándo | Qué recibe |
 |---|---|---|
 | Las que sigues | Al traer noticias, fotos y logos, y al abrir una noticia | La visita, como desde un navegador |
+| Las del catálogo | Al mirar el catálogo, para enseñar el último titular y el icono de las fuentes que ves | La visita |
+| Apple | Si añades un pódcast con un enlace de Apple Podcasts | El número del pódcast |
 | Google News | Si sigues un tema | Las palabras del tema |
 | Steam y CheapShark | Si sigues un juego o su precio | Qué juego es |
 | TVmaze y AniList | Si sigues series o anime | El título que buscas y las series que sigues |

@@ -1,10 +1,10 @@
 {
   "name": "NewsWatcher",
-  "version": "3.0.4",
-  "date": "2026-12-24",
-  "url": "https://github.com/A4HK/newswatcher-releases/releases/download/v3.0.4/NewsWatcher-3.0.4-setup.exe",
-  "size": 30641190,
-  "sha256": "e4cc2823cbe94cffe3255fda081cd3acd5881ad687f969ea23f7947f92473c94",
-  "notes": "Fallos corregidos:\n- Soltar un PDF o un boletín en la ventana no hacía nada. Ya se abre.\n- Botón del navegador: guardar una segunda página desde la misma pestaña no la guardaba.\n- Notas en lo subrayado: si volvías a una nota para seguir escribiendo, lo último se perdía.\n- Lista para escuchar: se quedaba colgada al cambiar la velocidad, la voz o el volumen mientras preparaba el audio, y con 60 noticias no admitía más. Ahora las ya oídas dejan sitio.\n- Algunos PDF con fórmulas o emojis no se abrían.\n- Arrastrar una foto dentro de la app ya no pide que sueltes un PDF.\n- Otros menores en el color de marcar, las fichas de vulnerabilidades, la pantalla de ambiente y los códigos QR.\n\nSi vienes de la 2.24.0 o de una anterior, lo nuevo de la 3.0 está en las notas de la 3.0.3.",
-  "sig": "Hu3k8FcimEjOoWvqJRSKu7Id1InHwfg4RLVem6Vq/5gsio0Ud0V6Gd5/501bZ7ol7A2EP+4ka1ZoCcDe10tTCQ=="
+  "version": "3.1.0",
+  "date": "2026-12-25",
+  "url": "https://github.com/A4HK/newswatcher-releases/releases/download/v3.1.0/NewsWatcher-3.1.0-setup.exe",
+  "size": 30751734,
+  "sha256": "e626b112d01498865907532ff150c462a20990334406ad8569a0b591d4d751d1",
+  "notes": "Novedades:\n- Catálogo nuevo: los temas a un lado y sus fuentes al otro, con el último titular de cada una. Pasa de unas 1.500 a unas 4.100 fuentes, ahora con pódcasts, y las de más prestigio llevan la etiqueta «Recomendada».\n- Añadir una fuente: vale una dirección a medias o un nombre, entiende más webs (Apple Podcasts, iVoox, PyPI, arXiv o Steam, entre otras), dice qué está probando y se puede cancelar.\n- Lector: los artículos salen más enteros y sin restos de la página, y aparecen los pódcasts que antes llegaban vacíos.\n- Ctrl+Alt+G guarda en la app la página que estés viendo en Chrome o Edge.\n- El primer arranque marca solo las fuentes recomendadas.\n\nFallos corregidos:\n- Fuentes del catálogo que ya no daban noticias: tienen otra dirección o se han quitado.",
+  "sig": "vmnrjqZoOM5iQ06MHuBLRf8D6TUMECAloD7GGPrw33gehGV0wSPMwUPJvz5qtQxGaLTrSmEoxSkebdu5M+HFBg=="
 }
