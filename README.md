@@ -10,7 +10,7 @@ NewsWatcher es una app gratuita para Windows, en español y en inglés. Reúne l
 
 <img src="imagenes/demo.gif" width="830" alt="El panel se abre desde el icono, se recorre la sección Hoy, se sigue una historia, se ve una nota bajo su párrafo, se mira el catálogo de fútbol y sale la pantalla de ambiente">
 
-<sub>Las imágenes son de la 3.1.2, la última versión, con noticias, medios, clubes y juegos inventados.</sub>
+<sub>Las imágenes son de la 3.1.2, con noticias, medios, clubes y juegos inventados.</sub>
 
 ### «Hoy» elige unas diez noticias y te dice por qué
 
@@ -39,7 +39,11 @@ Unas 4.100 fuentes comprobadas, ordenadas por temas y con las recomendadas marca
 
 ### Nuevo en la 3.1
 
-- **Catálogo nuevo:** unas 4.100 fuentes comprobadas, con pódcasts, ordenadas por temas, con el último titular de cada una y las recomendadas marcadas.
+- **Tus juegos:** encuentra los de Steam y Epic de tu PC y sigue sus noticias, sin cuenta ni contraseña. También trae tu lista de deseos de Steam, si es pública.
+- **¿Qué te gusta?:** escribe lo que quieres seguir y la app busca sus fuentes.
+- **Más fácil de usar:** botones con nombre, un solo «Añadir», «Fuentes» con casillas y Ajustes en una lista clara.
+- **Vistas nuevas:** Titulares, De una en una y Al lado. Y modo cine para los vídeos.
+- **Catálogo nuevo:** unas 4.100 fuentes comprobadas, con pódcasts, ordenadas por temas y popularidad, con el último titular de cada una y las recomendadas marcadas.
 - **Añadir es más fácil:** vale una dirección a medias o un nombre.
 - **Lector:** los artículos salen más enteros y limpios.
 - <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>G</kbd> guarda en la app la página que estés viendo en Chrome o Edge.
@@ -78,7 +82,7 @@ Pega una dirección y la app detecta cómo seguirla, o elige entre unas 4.100 fu
 | **YouTube y Twitch** | Vídeos nuevos, directos y chat |
 | **Reddit y Telegram** | Lo nuevo de comunidades y canales públicos |
 | **Cualquier tema** | Lo que publique Google News sobre esa palabra |
-| **Steam** | Novedades de tus juegos, ofertas y lista de deseos |
+| **Steam y Epic** | Noticias de tus juegos, y ofertas y lista de deseos de Steam |
 | **Series y anime** | Capítulos y estrenos |
 | **Tus programas** | Avisos de sus fallos de seguridad |
 | **Pisos y empleo** | Anuncios y ofertas nuevos de tus búsquedas |
@@ -89,7 +93,7 @@ Si vienes de otro lector, puedes importar tu archivo OPML o tus suscripciones de
 
 No hay cuentas, ni servidor propio, ni estadísticas de uso. Quien hace la app no recibe nada de lo que lees, buscas o guardas: todo queda en tu usuario de Windows. Al desinstalar, la app pregunta si quieres borrar también tus datos.
 
-La lista de tus programas instalados se lee para avisarte de sus fallos y no se envía a nadie.
+La lista de tus programas instalados se lee para avisarte de sus fallos y no se envía a nadie. Tus juegos de Steam y Epic se leen de los ficheros de tu PC, sin cuenta ni contraseña.
 
 <details>
 <summary><b>Con qué webs habla y qué reciben</b></summary>
@@ -102,7 +106,7 @@ La lista de tus programas instalados se lee para avisarte de sus fallos y no se 
 | Las del catálogo | Al mirar el catálogo, para enseñar el último titular y el icono de las fuentes que ves | La visita |
 | Apple | Si añades un pódcast con un enlace de Apple Podcasts | El número del pódcast |
 | Google News | Si sigues un tema | Las palabras del tema |
-| Steam y CheapShark | Si sigues un juego o su precio | Qué juego es |
+| Steam y CheapShark | Si sigues un juego o su precio, y para saber el nombre y la carátula de los de tu PC | Qué juego es. Si traes tu lista de deseos, también el número público de tu cuenta de Steam |
 | TVmaze y AniList | Si sigues series o anime | El título que buscas y las series que sigues |
 | YouTube y Twitch | Al ver un vídeo, un directo o su chat, y para saber si un canal emite | El canal o el vídeo. El chat carga también emoticonos de 7TV, BetterTTV y FrankerFaceZ |
 | pisos.com, Fotocasa, Habitaclia y portales de empleo | Solo si creas una búsqueda | La zona o el puesto, y los filtros |

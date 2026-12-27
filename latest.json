@@ -1,10 +1,10 @@
 {
   "name": "NewsWatcher",
-  "version": "3.1.2",
-  "date": "2026-12-25",
-  "url": "https://github.com/A4HK/newswatcher-releases/releases/download/v3.1.2/NewsWatcher-3.1.2-setup.exe",
-  "size": 30766405,
-  "sha256": "cfca931f486490ea5ffb9b7538fe53bfd162b2c0d1a0bf78ffde8f2e16508ece",
-  "notes": "Novedades:\n- Catálogo nuevo de Fútbol: los 20 equipos de Primera, cada uno con un botón «Añadir», y además LaLiga, fichajes, femenino, Segunda, Selección, vídeos y pódcasts.\n- «Solo…», en «Fuentes»: de una web de todo el fútbol, quédate con tu equipo o con las palabras que quieras.\n\nFallos corregidos:\n- El panel ya no se abre y se cierra al instante.\n- En la pantalla de ambiente, los botones ya no desaparecen con el ratón encima.\n- Al añadir una fuente con «Nueva sección…» ya puesta vuelve a salir el campo del nombre.\n- «Fuentes» ya no se cierra solo mientras se carga una fuente nueva.\n- El filtro de palabras de una fuente vale también para las webs vigiladas.",
-  "sig": "/MrHt/iynDtxDNzpaScWB6p2U9sW4H9MUtJb0NqwdkMMrXqHpgBAJQ4oVFPMpg+jF30H/67Cm1+BjBI2CP+yBg=="
+  "version": "3.1.3",
+  "date": "2026-12-26",
+  "url": "https://github.com/A4HK/newswatcher-releases/releases/download/v3.1.3/NewsWatcher-3.1.3-setup.exe",
+  "size": 30881162,
+  "sha256": "5a4d4f84063b63fea69523b2f0965e366401ecbf456b398d574c470db7923206",
+  "notes": "Novedades:\n- Más fácil de usar: botones con nombre, un solo «Añadir», «Fuentes» con casillas y Ajustes en una lista clara.\n- «¿Qué te gusta?»: escribe lo que quieres seguir y la aplicación busca sus fuentes.\n- «Tus juegos»: encuentra los de Steam y Epic de tu PC y sigue sus noticias. También trae tu lista de deseos de Steam, si es pública.\n- Vistas nuevas: Titulares, De una en una y Al lado.\n- Modo cine y tamaño del vídeo a tu gusto.\n- Catálogo ordenado por popularidad, con más temas.\n\nFallos corregidos:\n- «Vista», el menú ⋯ de cada noticia y el de cada sección se cierran al pulsarlos otra vez.\n- Lo que cambias mientras se actualizan las noticias ya no se pierde.\n- Un corte de luz ya no daña tus datos guardados.\n- Las webs que limitan las visitas dan menos errores.",
+  "sig": "mKQYXfX+llvNDLD4LLDfsxsKF7FRitLdVvxi5OyZwLl+Z98GoqgkwFEJ4c5UCT6Zp4ZWzZSR0JULQgpQLHw7Dg=="
 }
