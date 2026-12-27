@@ -1,10 +1,10 @@
 {
   "name": "NewsWatcher",
-  "version": "3.1.6",
+  "version": "3.1.7",
   "date": "2026-12-27",
-  "url": "https://github.com/A4HK/newswatcher-releases/releases/download/v3.1.6/NewsWatcher-3.1.6-setup.exe",
-  "size": 30910701,
-  "sha256": "c04eaf480c2071498224d783b3fd523cd48b209c3ae10482a9a55861b47e18fe",
-  "notes": "Novedades:\n- «Iniciar sesión en Steam» (opcional): trae tu lista de deseos, los juegos que sigues y tu biblioteca. La contraseña se escribe en la página de Steam y la aplicación no la lee ni la guarda.\n- Te avisa de las ofertas y de las salidas de tu lista de deseos.\n- Los menús de Vista y Orden, con flecha que indica si están abiertos.\n- «Fuentes» también en Twitch, para elegir qué canales ves.\n- La lista de deseos sale desplegada.\n\nFallos corregidos:\n- En ventanas anchas, los menús de Vista y Orden salían cortados.\n- Los juegos de Epic y los más nuevos de Steam ya salen con su foto.\n- Al elegir juegos faltaban algunos de los que habías jugado.\n- Algunos artículos traían al final titulares de otras noticias.",
-  "sig": "Lg3++mX2J2+1xcQujeBsyj7F6vb4tI0cAmPZ9x2eFVT2zDYysATZY93jnhCyZMZbgPnfF7WmtXwlDQe0ZEElAQ=="
+  "url": "https://github.com/A4HK/newswatcher-releases/releases/download/v3.1.7/NewsWatcher-3.1.7-setup.exe",
+  "size": 30914954,
+  "sha256": "0e1dd7f0a33f011f0d0878515a07ad7dabcc266a8845eb2f0f4fe0d43519fbe2",
+  "notes": "Fallos corregidos:\n- Al ver solo un juego o una sola fuente ya no se cuelan noticias antiguas de otros.\n- «Guardadas» funciona también desde Ajustes.\n- Algunos artículos traían anuncios entre los párrafos y al final.\n- Los títulos con letras deformadas ya no se salen de su sitio.",
+  "sig": "oSids4WcE6KpHpn4crNNE8FtxuFiVrilHsVBVTokX8XidTGPw6rlOuh0hobTXA9H/6tHeMdrfNWjIG/HHtl9DA=="
 }
