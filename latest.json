@@ -1,10 +1,10 @@
 {
   "name": "NewsWatcher",
-  "version": "3.1.3",
-  "date": "2026-12-26",
-  "url": "https://github.com/A4HK/newswatcher-releases/releases/download/v3.1.3/NewsWatcher-3.1.3-setup.exe",
-  "size": 30881162,
-  "sha256": "5a4d4f84063b63fea69523b2f0965e366401ecbf456b398d574c470db7923206",
-  "notes": "Novedades:\n- Más fácil de usar: botones con nombre, un solo «Añadir», «Fuentes» con casillas y Ajustes en una lista clara.\n- «¿Qué te gusta?»: escribe lo que quieres seguir y la aplicación busca sus fuentes.\n- «Tus juegos»: encuentra los de Steam y Epic de tu PC y sigue sus noticias. También trae tu lista de deseos de Steam, si es pública.\n- Vistas nuevas: Titulares, De una en una y Al lado.\n- Modo cine y tamaño del vídeo a tu gusto.\n- Catálogo ordenado por popularidad, con más temas.\n\nFallos corregidos:\n- «Vista», el menú ⋯ de cada noticia y el de cada sección se cierran al pulsarlos otra vez.\n- Lo que cambias mientras se actualizan las noticias ya no se pierde.\n- Un corte de luz ya no daña tus datos guardados.\n- Las webs que limitan las visitas dan menos errores.",
-  "sig": "mKQYXfX+llvNDLD4LLDfsxsKF7FRitLdVvxi5OyZwLl+Z98GoqgkwFEJ4c5UCT6Zp4ZWzZSR0JULQgpQLHw7Dg=="
+  "version": "3.1.6",
+  "date": "2026-12-27",
+  "url": "https://github.com/A4HK/newswatcher-releases/releases/download/v3.1.6/NewsWatcher-3.1.6-setup.exe",
+  "size": 30910701,
+  "sha256": "c04eaf480c2071498224d783b3fd523cd48b209c3ae10482a9a55861b47e18fe",
+  "notes": "Novedades:\n- «Iniciar sesión en Steam» (opcional): trae tu lista de deseos, los juegos que sigues y tu biblioteca. La contraseña se escribe en la página de Steam y la aplicación no la lee ni la guarda.\n- Te avisa de las ofertas y de las salidas de tu lista de deseos.\n- Los menús de Vista y Orden, con flecha que indica si están abiertos.\n- «Fuentes» también en Twitch, para elegir qué canales ves.\n- La lista de deseos sale desplegada.\n\nFallos corregidos:\n- En ventanas anchas, los menús de Vista y Orden salían cortados.\n- Los juegos de Epic y los más nuevos de Steam ya salen con su foto.\n- Al elegir juegos faltaban algunos de los que habías jugado.\n- Algunos artículos traían al final titulares de otras noticias.",
+  "sig": "Lg3++mX2J2+1xcQujeBsyj7F6vb4tI0cAmPZ9x2eFVT2zDYysATZY93jnhCyZMZbgPnfF7WmtXwlDQe0ZEElAQ=="
 }

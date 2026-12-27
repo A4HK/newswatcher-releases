@@ -39,7 +39,7 @@ Unas 4.100 fuentes comprobadas, ordenadas por temas y con las recomendadas marca
 
 ### Nuevo en la 3.1
 
-- **Tus juegos:** encuentra los de Steam y Epic de tu PC y sigue sus noticias, sin cuenta ni contraseña. También trae tu lista de deseos de Steam, si es pública.
+- **Tus juegos:** encuentra los de Steam y Epic de tu PC y sigue sus noticias, sin cuenta ni contraseña. Si además inicias sesión en Steam, trae tu lista de deseos, los juegos que sigues y tu biblioteca, y te avisa de ofertas y salidas.
 - **¿Qué te gusta?:** escribe lo que quieres seguir y la app busca sus fuentes.
 - **Más fácil de usar:** botones con nombre, un solo «Añadir», «Fuentes» con casillas y Ajustes en una lista clara.
 - **Vistas nuevas:** Titulares, De una en una y Al lado. Y modo cine para los vídeos.
@@ -91,9 +91,9 @@ Si vienes de otro lector, puedes importar tu archivo OPML o tus suscripciones de
 
 ## Privacidad
 
-No hay cuentas, ni servidor propio, ni estadísticas de uso. Quien hace la app no recibe nada de lo que lees, buscas o guardas: todo queda en tu usuario de Windows. Al desinstalar, la app pregunta si quieres borrar también tus datos.
+No hace falta ninguna cuenta, ni hay servidor propio, ni estadísticas de uso. Quien hace la app no recibe nada de lo que lees, buscas o guardas: todo queda en tu usuario de Windows. Al desinstalar, la app pregunta si quieres borrar también tus datos.
 
-La lista de tus programas instalados se lee para avisarte de sus fallos y no se envía a nadie. Tus juegos de Steam y Epic se leen de los ficheros de tu PC, sin cuenta ni contraseña.
+La lista de tus programas instalados se lee para avisarte de sus fallos y no se envía a nadie. Tus juegos de Steam y Epic se leen de los ficheros de tu PC, sin cuenta ni contraseña. Iniciar sesión en Steam es opcional: la contraseña se escribe en la página de Steam, la app no la lee ni la guarda, y la sesión se queda en tu PC.
 
 <details>
 <summary><b>Con qué webs habla y qué reciben</b></summary>
@@ -106,7 +106,7 @@ La lista de tus programas instalados se lee para avisarte de sus fallos y no se 
 | Las del catálogo | Al mirar el catálogo, para enseñar el último titular y el icono de las fuentes que ves | La visita |
 | Apple | Si añades un pódcast con un enlace de Apple Podcasts | El número del pódcast |
 | Google News | Si sigues un tema | Las palabras del tema |
-| Steam y CheapShark | Si sigues un juego o su precio, y para saber el nombre y la carátula de los de tu PC | Qué juego es. Si traes tu lista de deseos, también el número público de tu cuenta de Steam |
+| Steam y CheapShark | Si sigues un juego o su precio, y para saber el nombre y la carátula de los de tu PC | Qué juego es. Si traes tu lista de deseos, también el número público de tu cuenta de Steam. Si inicias sesión, Steam sabe que es tu cuenta; solo se lee |
 | TVmaze y AniList | Si sigues series o anime | El título que buscas y las series que sigues |
 | YouTube y Twitch | Al ver un vídeo, un directo o su chat, y para saber si un canal emite | El canal o el vídeo. El chat carga también emoticonos de 7TV, BetterTTV y FrankerFaceZ |
 | pisos.com, Fotocasa, Habitaclia y portales de empleo | Solo si creas una búsqueda | La zona o el puesto, y los filtros |
