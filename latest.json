@@ -1,10 +1,10 @@
 {
   "name": "NewsWatcher",
-  "version": "3.1.7",
+  "version": "3.1.10",
   "date": "2026-12-27",
-  "url": "https://github.com/A4HK/newswatcher-releases/releases/download/v3.1.7/NewsWatcher-3.1.7-setup.exe",
-  "size": 30914954,
-  "sha256": "0e1dd7f0a33f011f0d0878515a07ad7dabcc266a8845eb2f0f4fe0d43519fbe2",
-  "notes": "Fallos corregidos:\n- Al ver solo un juego o una sola fuente ya no se cuelan noticias antiguas de otros.\n- «Guardadas» funciona también desde Ajustes.\n- Algunos artículos traían anuncios entre los párrafos y al final.\n- Los títulos con letras deformadas ya no se salen de su sitio.",
-  "sig": "oSids4WcE6KpHpn4crNNE8FtxuFiVrilHsVBVTokX8XidTGPw6rlOuh0hobTXA9H/6tHeMdrfNWjIG/HHtl9DA=="
+  "url": "https://github.com/A4HK/newswatcher-releases/releases/download/v3.1.10/NewsWatcher-3.1.10-setup.exe",
+  "size": 30918258,
+  "sha256": "90d4edfb6ee35574a667371689ed8e3936eaec70023229f52989cbf576d803ce",
+  "notes": "Fallos corregidos al leer noticias:\n- Los vídeos de las noticias de Steam salían como un recuadro gris: ahora sale la foto, con enlace a YouTube.\n- Ya no se cuelan titulares de otras noticias dentro o al final del artículo en muchos periódicos y webs.\n- Fuera las invitaciones a suscribirse o a seguir a la web, y los menús de las fichas de pisos.\n- En las secciones de Twitch se quitan «Orden» y «Marcar todo leído», que ahí no servían.",
+  "sig": "Ybc+rU228k6R3hhHqUdg/s7BIYB5pgX+nE+nRBnsaxVsLYyMgFIQe4o9dQQQHwT3jn+Fd2+LIgQSsQUnLaJTCA=="
 }
