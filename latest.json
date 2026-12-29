@@ -1,10 +1,10 @@
 {
   "name": "NewsWatcher",
-  "version": "3.1.11",
+  "version": "3.1.12",
   "date": "2026-12-29",
-  "url": "https://github.com/A4HK/newswatcher-releases/releases/download/v3.1.11/NewsWatcher-3.1.11-setup.exe",
-  "size": 30919036,
-  "sha256": "f1be4d2199fd013000c1bf49b769f8da1ec4f1bc8ab02892f84bcca958ff0e46",
-  "notes": "Fallos corregidos:\n- Algunas noticias perdían párrafos al leerlas en la app: ahora salen enteras, también con sus tuits citados.\n- Fuera más cosas que se colaban de la web en el artículo: cajas de tienda, avisos legales, botones de compartir, fotos repetidas, logos y avatares.\n- El menú «⋯» ya no se cierra al pulsar «No cerrar al pulsar fuera» o «Siempre encima».\n- En «Guardadas» ya no se cuela el botón de seguir series.",
-  "sig": "FyF6O0cvShQC9q1jibW3sIry2xBGSmzujZ3cQipzVwNbfV3thNxciCPNbYDx5ENKkRw3dQLBji9vEvkCcbJ4Dw=="
+  "url": "https://github.com/A4HK/newswatcher-releases/releases/download/v3.1.12/NewsWatcher-3.1.12-setup.exe",
+  "size": 30936090,
+  "sha256": "8d6fa14c94379c88ba7871674701863f73900b031f0e90594fc1ce7ee4c25541",
+  "notes": "Fallos corregidos:\n- Los vídeos nuevos de YouTube podían tardar hasta 6 horas en salir: ahora se miran cada hora.\n- Alguna vez, al abrir la app, la página se quedaba en blanco.\n- Algunas noticias de un tema salían dos veces: una leída y otra sin leer.\n- Las noticias se leen mejor: tablas y títulos de Steam, frases que se partían, enlaces pegados y altas en boletines o firmas de la web que se colaban.\n- Los resúmenes ya no repiten el titular ni se cortan a mitad de palabra.\n- En «De una en una», al llegar noticias nuevas ya no vuelve a la primera.\n- Cuando una web no da su foto o su logo, sale un icono en vez de un cuadro vacío.\n- En inglés, «Privacidad» vuelve a salir en «Acerca de y ayuda».",
+  "sig": "snTXqQZ9OdhVoi+g5XvQ7DwiyvLjXxk00ddbjM2qnpDKhi1RD/PzP6A8cJp6TnTBycYc8123H+At2LvrNCNlAw=="
 }
