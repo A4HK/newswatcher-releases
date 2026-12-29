@@ -1,10 +1,10 @@
 {
   "name": "NewsWatcher",
-  "version": "3.1.12",
+  "version": "3.1.13",
   "date": "2026-12-29",
-  "url": "https://github.com/A4HK/newswatcher-releases/releases/download/v3.1.12/NewsWatcher-3.1.12-setup.exe",
-  "size": 30936090,
-  "sha256": "8d6fa14c94379c88ba7871674701863f73900b031f0e90594fc1ce7ee4c25541",
-  "notes": "Fallos corregidos:\n- Los vídeos nuevos de YouTube podían tardar hasta 6 horas en salir: ahora se miran cada hora.\n- Alguna vez, al abrir la app, la página se quedaba en blanco.\n- Algunas noticias de un tema salían dos veces: una leída y otra sin leer.\n- Las noticias se leen mejor: tablas y títulos de Steam, frases que se partían, enlaces pegados y altas en boletines o firmas de la web que se colaban.\n- Los resúmenes ya no repiten el titular ni se cortan a mitad de palabra.\n- En «De una en una», al llegar noticias nuevas ya no vuelve a la primera.\n- Cuando una web no da su foto o su logo, sale un icono en vez de un cuadro vacío.\n- En inglés, «Privacidad» vuelve a salir en «Acerca de y ayuda».",
-  "sig": "snTXqQZ9OdhVoi+g5XvQ7DwiyvLjXxk00ddbjM2qnpDKhi1RD/PzP6A8cJp6TnTBycYc8123H+At2LvrNCNlAw=="
+  "url": "https://github.com/A4HK/newswatcher-releases/releases/download/v3.1.13/NewsWatcher-3.1.13-setup.exe",
+  "size": 30933355,
+  "sha256": "b406ed220db95a4a1f2f0a136d6a186f9f2a7c449394a21d43fb90688bd3f9c5",
+  "notes": "Fallo corregido:\n- El botón «Actualizar» de la ventana solo volvía a leer lo que ya estaba descargado. Ahora busca noticias nuevas en todas tus fuentes y, al acabar, dice cuántas han llegado.",
+  "sig": "sZ1aJ6s7HcMa3urWsT5WYvTEEA2kbhPSMiaXns6+qdecTA2OWW73ebCn1NRiMTBhgOwM+y002WJdkpImwxuPAA=="
 }
