@@ -1,10 +1,10 @@
 {
   "name": "NewsWatcher",
-  "version": "3.1.10",
-  "date": "2026-12-27",
-  "url": "https://github.com/A4HK/newswatcher-releases/releases/download/v3.1.10/NewsWatcher-3.1.10-setup.exe",
-  "size": 30918258,
-  "sha256": "90d4edfb6ee35574a667371689ed8e3936eaec70023229f52989cbf576d803ce",
-  "notes": "Fallos corregidos al leer noticias:\n- Los vídeos de las noticias de Steam salían como un recuadro gris: ahora sale la foto, con enlace a YouTube.\n- Ya no se cuelan titulares de otras noticias dentro o al final del artículo en muchos periódicos y webs.\n- Fuera las invitaciones a suscribirse o a seguir a la web, y los menús de las fichas de pisos.\n- En las secciones de Twitch se quitan «Orden» y «Marcar todo leído», que ahí no servían.",
-  "sig": "Ybc+rU228k6R3hhHqUdg/s7BIYB5pgX+nE+nRBnsaxVsLYyMgFIQe4o9dQQQHwT3jn+Fd2+LIgQSsQUnLaJTCA=="
+  "version": "3.1.11",
+  "date": "2026-12-29",
+  "url": "https://github.com/A4HK/newswatcher-releases/releases/download/v3.1.11/NewsWatcher-3.1.11-setup.exe",
+  "size": 30919036,
+  "sha256": "f1be4d2199fd013000c1bf49b769f8da1ec4f1bc8ab02892f84bcca958ff0e46",
+  "notes": "Fallos corregidos:\n- Algunas noticias perdían párrafos al leerlas en la app: ahora salen enteras, también con sus tuits citados.\n- Fuera más cosas que se colaban de la web en el artículo: cajas de tienda, avisos legales, botones de compartir, fotos repetidas, logos y avatares.\n- El menú «⋯» ya no se cierra al pulsar «No cerrar al pulsar fuera» o «Siempre encima».\n- En «Guardadas» ya no se cuela el botón de seguir series.",
+  "sig": "FyF6O0cvShQC9q1jibW3sIry2xBGSmzujZ3cQipzVwNbfV3thNxciCPNbYDx5ENKkRw3dQLBji9vEvkCcbJ4Dw=="
 }
