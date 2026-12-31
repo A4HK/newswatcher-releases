@@ -1,10 +1,10 @@
 {
   "name": "NewsWatcher",
-  "version": "3.1.13",
-  "date": "2026-12-29",
-  "url": "https://github.com/A4HK/newswatcher-releases/releases/download/v3.1.13/NewsWatcher-3.1.13-setup.exe",
-  "size": 30933355,
-  "sha256": "b406ed220db95a4a1f2f0a136d6a186f9f2a7c449394a21d43fb90688bd3f9c5",
-  "notes": "Fallo corregido:\n- El botón «Actualizar» de la ventana solo volvía a leer lo que ya estaba descargado. Ahora busca noticias nuevas en todas tus fuentes y, al acabar, dice cuántas han llegado.",
-  "sig": "sZ1aJ6s7HcMa3urWsT5WYvTEEA2kbhPSMiaXns6+qdecTA2OWW73ebCn1NRiMTBhgOwM+y002WJdkpImwxuPAA=="
+  "version": "3.1.14",
+  "date": "2027-01-01",
+  "url": "https://github.com/A4HK/newswatcher-releases/releases/download/v3.1.14/NewsWatcher-3.1.14-setup.exe",
+  "size": 30936663,
+  "sha256": "801cbdbd68db3da7ce13cbed3012446e665dd4b818f3698ed6fc54ac49eb0431",
+  "notes": "Fallo corregido:\n- Los juegos que ya habías comprado seguían en la lista de deseos. Ahora salen de ella, igual que los que quitas de tu lista en Steam. «Actualizar» vuelve a leer Steam al momento.\n\nCambio:\n- Mientras se actualiza, los tres puntos de «Más» suben y bajan de uno en uno.",
+  "sig": "//yffC71Yr2OEd0K/QA/NP/7/USwlS5WT5iDru9NImwYAXCbNTCypxKJ0WVn6uybxBvzhd2WzHgCl4ihr2DWDQ=="
 }
